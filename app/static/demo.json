@@ -1,0 +1,88 @@
+{
+ "examples": [
+  [
+   "தமிழ்",
+   "வீட்டு உரிமையாளர் டெபாசிட் தரவில்லை, இலவச சட்ட உதவி வேண்டும்"
+  ],
+  [
+   "हिन्दी",
+   "बेटी की इंजीनियरिंग पढ़ाई के लिए छात्रवृत्ति"
+  ],
+  [
+   "Hinglish",
+   "naya ration card banwana hai"
+  ],
+  [
+   "मराठी",
+   "रस्त्यावर अपघात झाला आहे"
+  ],
+  [
+   "English",
+   "someone took money from my bank account online"
+  ],
+  [
+   "English",
+   "widow pension in Tamil Nadu"
+  ]
+ ],
+ "demo": [
+  {
+   "title": "Tamil: a tenant's deposit",
+   "q": "வீட்டு உரிமையாளர் டெபாசிட் தரவில்லை, இலவச சட்ட உதவி வேண்டும்",
+   "state": "maharashtra",
+   "look": "Free legal aid comes first (NALSA 15100, then Tele-Law for advice by phone), with a call button. The labels switch to Tamil."
+  },
+  {
+   "title": "Hindi: a daughter's engineering scholarship",
+   "q": "बेटी की इंजीनियरिंग पढ़ाई के लिए छात्रवृत्ति",
+   "state": "maharashtra",
+   "look": "Girls' technical scholarships, with who can apply, the documents to keep ready and the sentence that matched."
+  },
+  {
+   "title": "Hinglish: a new ration card",
+   "q": "naya ration card banwana hai",
+   "state": "maharashtra",
+   "look": "Hinglish is recognised. Mumbai's new ration card service comes first, with the ration card helpline 14445."
+  },
+  {
+   "title": "Marathi: an accident on the road",
+   "q": "रस्त्यावर अपघात झाला आहे",
+   "state": "maharashtra",
+   "look": "Emergency is detected, so a red card with Call 112 comes first."
+  },
+  {
+   "title": "English: money taken from a bank account",
+   "q": "someone took money from my bank account online",
+   "state": "maharashtra",
+   "look": "The national cyber crime helpline 1930 comes first."
+  },
+  {
+   "title": "A state named in the question",
+   "q": "widow pension in Tamil Nadu",
+   "state": "all",
+   "look": "Tamil Nadu is picked up from the words, and Tamil Nadu plus national schemes are shown."
+  },
+  {
+   "title": "About me: what fits you",
+   "q": "monthly pension for senior citizens above 60",
+   "state": "maharashtra",
+   "me": {
+    "age": 35,
+    "gender": "woman"
+   },
+   "look": "With age 35 set, pensions for people over 60 or 65 (such as Shravanbal Seva) move to 'Probably not for you', with the reason, checked on the phone."
+  },
+  {
+   "title": "Tamil: a near miss is not hidden",
+   "q": "அந்தேரியில் உள்ள என் வீட்டுக்கு சொத்து வரி எங்கே கட்டணும்?",
+   "state": "maharashtra",
+   "look": "No entry is a confident match, so it says so; under 'These might help' Mumbai's property tax service still comes first."
+  },
+  {
+   "title": "Nothing fits: it says so",
+   "q": "cricket score today",
+   "state": "maharashtra",
+   "look": "No service is invented. It says nothing matched and gives general helplines."
+  }
+ ]
+}

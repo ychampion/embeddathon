@@ -1,0 +1,341 @@
+{
+ "_about": "Situations each helpline, legal aid service and ration complaint line covers, in the words people use, in five languages, written from each service's official remit. Each text becomes one more Param 2 vector for that entry; not shown on cards.",
+ "legal_aid_all": {
+  "en": "Free legal services for people with low income, women, children, workers and others the law names: a lawyer for a court case, help with bail after an arrest, a dispute with a landlord or tenant, wages withheld by an employer, domestic violence, a property or family dispute, being cheated, settlement at a Lok Adalat.",
+  "hi": "कम आय वाले लोगों, महिलाओं, बच्चों, मज़दूरों और कानून में बताए गए अन्य लोगों के लिए मुफ़्त कानूनी सेवा: अदालत के मुकदमे के लिए वकील, गिरफ्तारी के बाद ज़मानत में मदद, मकान मालिक या किरायेदार से विवाद, मालिक द्वारा रोकी गई मज़दूरी, घरेलू हिंसा, संपत्ति या पारिवारिक विवाद, धोखाधड़ी, लोक अदालत में समझौता।",
+  "mr": "कमी उत्पन्न असलेले लोक, महिला, मुले, कामगार आणि कायद्याने सांगितलेल्या इतरांसाठी मोफत कायदेशीर सेवा: न्यायालयीन खटल्यासाठी वकील, अटकेनंतर जामिनासाठी मदत, घरमालक किंवा भाडेकरूशी वाद, मालकाने अडवलेली मजुरी, घरगुती हिंसाचार, मालमत्ता किंवा कौटुंबिक वाद, फसवणूक, लोक अदालतीत तडजोड.",
+  "ta": "குறைந்த வருமானம் உள்ளவர்கள், பெண்கள், குழந்தைகள், தொழிலாளர்கள் மற்றும் சட்டம் குறிப்பிடும் பிறருக்கு இலவச சட்ட சேவை: நீதிமன்ற வழக்குக்கு வழக்கறிஞர், கைதுக்குப் பிறகு பிணையில் உதவி, வீட்டு உரிமையாளர் அல்லது குடியிருப்பவருடன் தகராறு, முதலாளி நிறுத்திய ஊதியம், குடும்ப வன்முறை, சொத்து அல்லது குடும்பத் தகராறு, மோசடி, லோக் அதாலத் சமரசம்.",
+  "hinglish": "kam aamdani walon, mahilaon, bachchon aur mazdooron ke liye muft kanooni sahayata: court case ke liye sarkari vakil, giraftari ke baad zamanat, kirayedar ya makaan malik ka vivad, malik ne mazdoori rok li, gharelu hinsa, property ya parivar ka vivad, lok adalat mein samjhauta"
+ },
+ "entries": {
+  "helpline:erss-112": {
+   "en": "Any emergency right now: accident, fire, someone attacked, a person unconscious or not breathing, a child missing, danger to life; police, ambulance and fire brigade.",
+   "hi": "अभी कोई भी आपात स्थिति: दुर्घटना, आग, किसी पर हमला, कोई बेहोश या सांस नहीं ले रहा, बच्चा गुम, जान का खतरा; पुलिस, एम्बुलेंस और फायर ब्रिगेड।",
+   "mr": "आत्ता कोणतीही आणीबाणी: अपघात, आग, कोणावर हल्ला, कोणी बेशुद्ध किंवा श्वास घेत नाही, मूल हरवले, जीवाला धोका; पोलीस, रुग्णवाहिका आणि अग्निशमन दल.",
+   "ta": "இப்போதே அவசரம்: விபத்து, தீ, யாரோ தாக்குகிறார்கள், ஒருவர் மயங்கி விழுந்தார் அல்லது மூச்சு விடவில்லை, குழந்தை காணவில்லை, உயிருக்கு ஆபத்து; போலீஸ், ஆம்புலன்ஸ், தீயணைப்பு.",
+   "hinglish": "emergency hai abhi: accident ho gaya, aag lagi, koi hamla kar raha, koi behosh pada hai saans nahi le raha, bachcha gum ho gaya, jaan ka khatra, police ambulance bulao"
+  },
+  "helpline:police-100": {
+   "en": "Call the police: a crime happening now, theft, a fight, someone threatening you.",
+   "hi": "पुलिस बुलानी है: अभी अपराध हो रहा है, चोरी, मारपीट, कोई धमका रहा है।",
+   "mr": "पोलिसांना बोलवायचे आहे: आत्ता गुन्हा घडतोय, चोरी, मारामारी, कोणी धमकी देतोय.",
+   "ta": "போலீஸை அழைக்க: இப்போது குற்றம் நடக்கிறது, திருட்டு, சண்டை, யாரோ மிரட்டுகிறார்கள்.",
+   "hinglish": "police ko bulana hai, chori ho gayi, ladai ho rahi, koi dhamki de raha"
+  },
+  "helpline:mumbai-police-control": {
+   "en": "Police help in Mumbai: a crime, a fight, theft or danger in the city.",
+   "hi": "मुंबई में पुलिस मदद: अपराध, झगड़ा, चोरी या शहर में खतरा।",
+   "mr": "मुंबईत पोलिसांची मदत: गुन्हा, भांडण, चोरी किंवा धोका.",
+   "ta": "மும்பையில் போலீஸ் உதவி: குற்றம், சண்டை, திருட்டு அல்லது ஆபத்து.",
+   "hinglish": "mumbai mein police ki madad chahiye, chori ya jhagda ho gaya"
+  },
+  "helpline:mumbai-police-women-senior": {
+   "en": "Mumbai Police help for a woman being harassed or an elderly person living alone who needs police help.",
+   "hi": "मुंबई पुलिस: महिला को परेशान किया जा रहा है, या अकेले रहने वाले बुज़ुर्ग को पुलिस की मदद चाहिए।",
+   "mr": "मुंबई पोलीस: महिलेला त्रास दिला जातोय, किंवा एकट्या राहणाऱ्या ज्येष्ठ नागरिकाला पोलिसांची मदत हवी.",
+   "ta": "மும்பை போலீஸ்: பெண்ணுக்குத் தொல்லை, அல்லது தனியாக வாழும் முதியவருக்கு போலீஸ் உதவி வேண்டும்.",
+   "hinglish": "mumbai police, ladki ko pareshan kar rahe, akele rehne wale budhe ko madad chahiye"
+  },
+  "helpline:fire-101": {
+   "en": "Fire in a house or building, smoke, a building collapse, someone trapped who needs rescue.",
+   "hi": "घर या इमारत में आग, धुआँ, इमारत गिरना, कोई फँसा है और बचाना है।",
+   "mr": "घरात किंवा इमारतीत आग, धूर, इमारत कोसळली, कोणी अडकले आहे.",
+   "ta": "வீட்டில் அல்லது கட்டிடத்தில் தீ, புகை, கட்டிடம் இடிந்தது, யாரோ சிக்கியுள்ளார்.",
+   "hinglish": "fire brigade bulana hai, ghar ya building mein aag, building ka hissa gira, kisi ko bachana hai"
+  },
+  "helpline:ambulance-108-maharashtra": {
+   "en": "Free ambulance in Maharashtra: a medical emergency, an accident, a heart attack, labour pains or a pregnancy emergency.",
+   "hi": "महाराष्ट्र में मुफ़्त एम्बुलेंस: मेडिकल इमरजेंसी, दुर्घटना, दिल का दौरा, प्रसव पीड़ा या गर्भावस्था की आपात स्थिति।",
+   "mr": "महाराष्ट्रात मोफत रुग्णवाहिका: वैद्यकीय आणीबाणी, अपघात, हृदयविकाराचा झटका, प्रसूती कळा.",
+   "ta": "மகாராஷ்டிராவில் இலவச ஆம்புலன்ஸ்: மருத்துவ அவசரம், விபத்து, மாரடைப்பு, பிரசவ வலி.",
+   "hinglish": "ambulance chahiye free, accident, heart attack, delivery ka dard shuru"
+  },
+  "helpline:bmc-1916": {
+   "en": "Mumbai disaster: flooding, a fallen tree, a building collapse, a landslide, waterlogging in the city.",
+   "hi": "मुंबई में आपदा: बाढ़, पेड़ गिरना, इमारत गिरना, भूस्खलन, पानी भरना।",
+   "mr": "मुंबईत आपत्ती: पूर, झाड पडले, इमारत कोसळली, दरड कोसळली, पाणी साचले.",
+   "ta": "மும்பையில் பேரிடர்: வெள்ளம், மரம் விழுந்தது, கட்டிடம் இடிந்தது, நிலச்சரிவு, தண்ணீர் தேங்கியது.",
+   "hinglish": "mumbai mein paani bhar gaya, ped gir gaya, building giri, landslide"
+  },
+  "helpline:maharashtra-eoc": {
+   "en": "A flood, cyclone or other disaster anywhere in Maharashtra.",
+   "hi": "महाराष्ट्र में बाढ़, चक्रवात या कोई और आपदा।",
+   "mr": "महाराष्ट्रात पूर, चक्रीवादळ किंवा इतर आपत्ती.",
+   "ta": "மகாராஷ்டிராவில் வெள்ளம், புயல் அல்லது வேறு பேரிடர்.",
+   "hinglish": "maharashtra mein baadh ya toofan aaya"
+  },
+  "helpline:disaster-1078": {
+   "en": "Information and relief during a major disaster such as a flood, earthquake or cyclone.",
+   "hi": "बाढ़, भूकंप या चक्रवात जैसी बड़ी आपदा में जानकारी और राहत।",
+   "mr": "पूर, भूकंप किंवा चक्रीवादळासारख्या मोठ्या आपत्तीत माहिती आणि मदत.",
+   "ta": "வெள்ளம், நிலநடுக்கம், புயல் போன்ற பெரிய பேரிடரில் தகவல் மற்றும் நிவாரணம்.",
+   "hinglish": "baadh ya bhukamp aaya, rahat chahiye"
+  },
+  "helpline:nhai-1033": {
+   "en": "Accident or vehicle breakdown on a national highway; need an ambulance, crane or highway patrol.",
+   "hi": "नेशनल हाईवे पर दुर्घटना या गाड़ी खराब; एम्बुलेंस, क्रेन या हाईवे पेट्रोल चाहिए।",
+   "mr": "राष्ट्रीय महामार्गावर अपघात किंवा गाडी बंद पडली; रुग्णवाहिका किंवा क्रेन हवी.",
+   "ta": "தேசிய நெடுஞ்சாலையில் விபத்து அல்லது வண்டி பழுது; ஆம்புலன்ஸ் அல்லது கிரேன் வேண்டும்.",
+   "hinglish": "highway pe accident ho gaya, gaadi kharab ho gayi, crane chahiye"
+  },
+  "helpline:women-181": {
+   "en": "A woman facing violence or abuse at home or outside, harassment, dowry demands, threats; needs help, shelter or counselling.",
+   "hi": "महिला के साथ घर में या बाहर हिंसा, मारपीट, उत्पीड़न, दहेज की माँग, धमकी; मदद, आश्रय या परामर्श चाहिए।",
+   "mr": "महिलेवर घरात किंवा बाहेर हिंसा, मारहाण, छळ, हुंड्याची मागणी, धमकी; मदत किंवा आश्रय हवा.",
+   "ta": "பெண்ணுக்கு வீட்டில் அல்லது வெளியே வன்முறை, அடி, துன்புறுத்தல், வரதட்சணை கேட்பது, மிரட்டல்; உதவி அல்லது தங்குமிடம் வேண்டும்.",
+   "hinglish": "pati maarta hai, sasural wale dahej maang rahe, ladki ko pareshan kar rahe, mahila ko madad chahiye"
+  },
+  "helpline:women-1091": {
+   "en": "Police help for a woman in distress: being followed, harassed or threatened.",
+   "hi": "मुसीबत में महिला के लिए पुलिस मदद: कोई पीछा कर रहा है, छेड़ रहा है या धमका रहा है।",
+   "mr": "संकटात असलेल्या महिलेसाठी पोलीस मदत: कोणी पाठलाग करतोय, छेड काढतोय, धमकी देतोय.",
+   "ta": "ஆபத்தில் உள்ள பெண்ணுக்கு போலீஸ் உதவி: பின்தொடர்கிறார்கள், தொல்லை, மிரட்டல்.",
+   "hinglish": "koi ladki ka peecha kar raha hai, chhed raha hai, police help chahiye"
+  },
+  "helpline:ncw-14490": {
+   "en": "Complaint to the National Commission for Women by a woman facing violence, harassment at work or at home, or cyber harassment.",
+   "hi": "हिंसा, कार्यस्थल या घर पर उत्पीड़न, या ऑनलाइन उत्पीड़न झेल रही महिला की राष्ट्रीय महिला आयोग में शिकायत।",
+   "mr": "हिंसा, कामाच्या ठिकाणी किंवा घरी छळ, ऑनलाइन छळ झालेल्या महिलेची राष्ट्रीय महिला आयोगाकडे तक्रार.",
+   "ta": "வன்முறை, பணியிடம் அல்லது வீட்டில் துன்புறுத்தல், இணைய துன்புறுத்தல் பற்றி தேசிய மகளிர் ஆணையத்தில் புகார்.",
+   "hinglish": "office mein harassment, ghar mein atyachar, online pareshan kar rahe, mahila aayog mein complaint"
+  },
+  "helpline:child-1098": {
+   "en": "A child in danger or needing care: child labour, a child being beaten or abused, a child begging alone or lost, child marriage.",
+   "hi": "खतरे में या देखभाल की ज़रूरत वाला बच्चा: बाल मज़दूरी, बच्चे को मारना या शोषण, अकेला भीख माँगता या खोया बच्चा, बाल विवाह।",
+   "mr": "धोक्यात किंवा काळजीची गरज असलेले मूल: बालमजुरी, मुलाला मारहाण किंवा शोषण, एकटे भीक मागणारे किंवा हरवलेले मूल, बालविवाह.",
+   "ta": "ஆபத்தில் அல்லது பராமரிப்பு தேவைப்படும் குழந்தை: குழந்தைத் தொழிலாளர், குழந்தையை அடித்தல் அல்லது துன்புறுத்தல், தனியாக பிச்சை எடுக்கும் அல்லது தொலைந்த குழந்தை, குழந்தைத் திருமணம்.",
+   "hinglish": "bachche se mazdoori, bachche ke saath maarpeet ya shoshan, akela ya khoya hua bachcha, baal vivah rokna"
+  },
+  "helpline:elderline-14567": {
+   "en": "An elderly person or senior citizen ill-treated, neglected or cheated of money by family, living alone and needing help, information or someone to talk to.",
+   "hi": "बुज़ुर्ग या वरिष्ठ नागरिक के साथ परिवार बुरा बर्ताव करता है, ध्यान नहीं रखता या पैसे हड़प लेता है, अकेले रहते हैं, मदद या बात करने वाला चाहिए।",
+   "mr": "ज्येष्ठ नागरिकाशी कुटुंब वाईट वागते, काळजी घेत नाही किंवा पैसे हडपते, एकटे राहतात, मदत किंवा बोलायला कोणी हवे.",
+   "ta": "முதியவரை குடும்பத்தினர் மோசமாக நடத்துகிறார்கள், கவனிக்கவில்லை அல்லது பணத்தை அபகரிக்கிறார்கள், தனியாக வாழ்கிறார், உதவி அல்லது பேச ஒருவர் வேண்டும்.",
+   "hinglish": "budhe logon ke saath ghar wale bura vyavhaar karte, dhyan nahi rakhte, paisa hadap lete, senior citizen ki helpline"
+  },
+  "helpline:tele-manas-14416": {
+   "en": "Feeling sad, low or depressed for a long time, anxiety, stress, sleep problems, thoughts of suicide; free counselling by phone in your own language.",
+   "hi": "लंबे समय से उदासी, डिप्रेशन, घबराहट, तनाव, नींद नहीं आती, आत्महत्या के विचार; किसी से बात करने के लिए मुफ़्त काउंसलिंग।",
+   "mr": "खूप दिवसांपासून उदास वाटणे, नैराश्य, चिंता, ताण, झोप न येणे, आत्महत्येचे विचार; बोलण्यासाठी मोफत समुपदेशन.",
+   "ta": "நீண்ட நாளாக மன வருத்தம், மனச்சோர்வு, பதற்றம், மன அழுத்தம், தூக்கம் வரவில்லை, தற்கொலை எண்ணம்; பேச இலவச ஆலோசனை.",
+   "hinglish": "mann bahut udaas, tension aur ghabrahat, neend ki problem, mental health ke liye baat karne ki helpline"
+  },
+  "helpline:de-addiction-14446": {
+   "en": "Someone addicted to alcohol, drugs or other substances who wants to quit; counselling and de-addiction centres.",
+   "hi": "शराब, ड्रग्स या नशे की लत छुड़ानी है; परामर्श और नशा मुक्ति केंद्र।",
+   "mr": "दारू, ड्रग्स किंवा व्यसन सोडवायचे आहे; समुपदेशन आणि व्यसनमुक्ती केंद्र.",
+   "ta": "மது, போதைப்பொருள் பழக்கத்தை விட வேண்டும்; ஆலோசனை மற்றும் போதை மீட்பு மையம்.",
+   "hinglish": "sharab ki lat chhudani hai, drugs ka nasha, nasha mukti kendra"
+  },
+  "helpline:ncb-manas-1933": {
+   "en": "Report drug selling or drug trafficking in your area to the Narcotics Control Bureau.",
+   "hi": "अपने इलाके में ड्रग्स बिकने या तस्करी की जानकारी नारकोटिक्स कंट्रोल ब्यूरो को दें।",
+   "mr": "आपल्या भागात ड्रग्स विक्री किंवा तस्करीची माहिती नार्कोटिक्स कंट्रोल ब्युरोला द्या.",
+   "ta": "உங்கள் பகுதியில் போதைப்பொருள் விற்பனை அல்லது கடத்தலை போதைப்பொருள் கட்டுப்பாட்டுப் பணியகத்திடம் தெரிவிக்க.",
+   "hinglish": "area mein drugs bik rahe hai, report karna hai"
+  },
+  "helpline:health-104": {
+   "en": "Health advice on the phone: a fever or illness, which doctor or hospital to go to, medicines.",
+   "hi": "फ़ोन पर स्वास्थ्य सलाह: बुखार या बीमारी, किस डॉक्टर या अस्पताल जाएँ, दवाइयाँ।",
+   "mr": "फोनवर आरोग्य सल्ला: ताप किंवा आजार, कोणत्या डॉक्टर किंवा रुग्णालयात जावे, औषधे.",
+   "ta": "தொலைபேசியில் சுகாதார ஆலோசனை: காய்ச்சல் அல்லது நோய், எந்த மருத்துவர் அல்லது மருத்துவமனை, மருந்துகள்.",
+   "hinglish": "bukhar hai, kis doctor ke paas jaayein, health advice phone pe"
+  },
+  "helpline:ayushman-14555": {
+   "en": "Ayushman Bharat health card: am I eligible, which hospital accepts it, a hospital refused free treatment.",
+   "hi": "आयुष्मान भारत कार्ड: क्या मैं पात्र हूँ, कौन सा अस्पताल लेता है, अस्पताल ने मुफ़्त इलाज से मना किया।",
+   "mr": "आयुष्मान भारत कार्ड: मी पात्र आहे का, कोणते रुग्णालय स्वीकारते, रुग्णालयाने मोफत उपचार नाकारले.",
+   "ta": "ஆயுஷ்மான் பாரத் அட்டை: நான் தகுதியானவரா, எந்த மருத்துவமனை ஏற்கும், மருத்துவமனை இலவச சிகிச்சை மறுத்தது.",
+   "hinglish": "ayushman card hai, hospital free ilaaj nahi kar raha, complaint"
+  },
+  "helpline:cybercrime-1930": {
+   "en": "Money taken from my bank account by online fraud: UPI fraud, a fake call asking for an OTP, a card or loan app scam; report it at once.",
+   "hi": "ऑनलाइन धोखाधड़ी से खाते से पैसे कट गए: UPI फ्रॉड, फ़ोन पर OTP माँगकर ठगी, कार्ड या लोन ऐप स्कैम; तुरंत शिकायत करें।",
+   "mr": "ऑनलाइन फसवणुकीने खात्यातून पैसे गेले: UPI फसवणूक, फोनवर OTP मागून फसवणूक, कार्ड किंवा लोन ॲप घोटाळा; लगेच तक्रार करा.",
+   "ta": "ஆன்லைன் மோசடியில் வங்கிக் கணக்கிலிருந்து பணம் போனது: UPI மோசடி, போனில் OTP கேட்டு ஏமாற்றுதல், கார்டு அல்லது லோன் ஆப் மோசடி; உடனே புகார் செய்யுங்கள்.",
+   "hinglish": "online thagi ho gayi, bank account se paise nikal gaye, UPI ya OTP wala scam, cyber complaint"
+  },
+  "helpline:consumer-1915": {
+   "en": "A shop or company sold a faulty product, will not replace it or refund, an online order was wrong, a service was not given; consumer complaint.",
+   "hi": "दुकान या कंपनी ने खराब सामान बेचा, बदल नहीं रहे या पैसे वापस नहीं कर रहे, ऑनलाइन ऑर्डर गलत आया; उपभोक्ता शिकायत।",
+   "mr": "दुकानाने किंवा कंपनीने खराब वस्तू विकली, बदलून देत नाहीत किंवा पैसे परत करत नाहीत, ऑनलाइन ऑर्डर चुकीची; ग्राहक तक्रार.",
+   "ta": "கடை அல்லது நிறுவனம் பழுதான பொருள் விற்றது, மாற்றவோ பணம் திருப்பவோ மறுக்கிறது, ஆன்லைன் ஆர்டர் தவறு; நுகர்வோர் புகார்.",
+   "hinglish": "kharab saman diya, refund nahi de rahe, online order galat aaya, consumer complaint"
+  },
+  "helpline:cvc-1964": {
+   "en": "A central government official asked for a bribe or is corrupt; complaint about corruption.",
+   "hi": "केंद्र सरकार के अधिकारी ने रिश्वत माँगी या भ्रष्टाचार; शिकायत।",
+   "mr": "केंद्र सरकारच्या अधिकाऱ्याने लाच मागितली किंवा भ्रष्टाचार; तक्रार.",
+   "ta": "மத்திய அரசு அதிகாரி லஞ்சம் கேட்டார் அல்லது ஊழல்; புகார்.",
+   "hinglish": "central govt officer ne rishwat maangi, corruption complaint"
+  },
+  "helpline:acb-maharashtra-1064": {
+   "en": "A Maharashtra government employee, clerk or police officer is asking for a bribe.",
+   "hi": "महाराष्ट्र सरकार का कर्मचारी, बाबू या पुलिस वाला रिश्वत माँग रहा है।",
+   "mr": "महाराष्ट्र सरकारचा कर्मचारी, कारकून किंवा पोलीस लाच मागतोय.",
+   "ta": "மகாராஷ்டிரா அரசு ஊழியர், எழுத்தர் அல்லது போலீஸ் லஞ்சம் கேட்கிறார்.",
+   "hinglish": "sarkari babu rishwat maang raha hai maharashtra mein"
+  },
+  "helpline:rbi-ombudsman-14448": {
+   "en": "A complaint against a bank: wrong charges, the bank not solving my problem, loan or account trouble.",
+   "hi": "बैंक के खिलाफ शिकायत: गलत चार्ज कटा, बैंक समस्या हल नहीं कर रहा, लोन या खाते की परेशानी।",
+   "mr": "बँकेविरुद्ध तक्रार: चुकीचे शुल्क, बँक समस्या सोडवत नाही, कर्ज किंवा खात्याची अडचण.",
+   "ta": "வங்கி மீது புகார்: தவறான கட்டணம், வங்கி பிரச்சினையைத் தீர்க்கவில்லை, கடன் அல்லது கணக்கு சிக்கல்.",
+   "hinglish": "bank ne galat charge kaat liya, bank sun nahi raha, complaint"
+  },
+  "helpline:epfo-14470": {
+   "en": "Provident fund (PF) and EPF pension: withdraw PF from an old job, UAN, PF claim not settled.",
+   "hi": "पीएफ और ईपीएफ पेंशन: पुरानी नौकरी का पीएफ निकालना, UAN, पीएफ क्लेम अटका है।",
+   "mr": "पीएफ आणि ईपीएफ पेन्शन: जुन्या नोकरीचा पीएफ काढणे, UAN, पीएफ क्लेम अडकला.",
+   "ta": "பிஎஃப் மற்றும் இபிஎஃப் ஓய்வூதியம்: பழைய வேலையின் பிஎஃப் எடுப்பது, UAN, பிஎஃப் கிளைம் நிலுவை.",
+   "hinglish": "purani company ka PF nikalna hai, UAN, PF claim atka hai"
+  },
+  "helpline:eshram-14434": {
+   "en": "Unorganised worker, daily wage labourer or domestic worker: e-Shram card registration and problems.",
+   "hi": "असंगठित मज़दूर, दिहाड़ी मज़दूर या घरेलू कामगार: ई-श्रम कार्ड पंजीकरण और समस्या।",
+   "mr": "असंघटित कामगार, रोजंदारी मजूर किंवा घरकामगार: ई-श्रम कार्ड नोंदणी आणि अडचणी.",
+   "ta": "அமைப்புசாரா தொழிலாளர், தினக்கூலி அல்லது வீட்டு வேலை செய்பவர்: இ-ஷ்ரம் அட்டை பதிவு மற்றும் பிரச்சினைகள்.",
+   "hinglish": "mazdoor hoon, e-shram card banwana hai"
+  },
+  "helpline:kisan-call-centre": {
+   "en": "A farmer asking an expert about crops, pests, seeds or fertiliser in their own language.",
+   "hi": "किसान फ़सल, कीड़े, बीज या खाद के बारे में विशेषज्ञ से अपनी भाषा में पूछे।",
+   "mr": "शेतकऱ्याने पीक, कीड, बियाणे किंवा खत याबद्दल तज्ञाला आपल्या भाषेत विचारावे.",
+   "ta": "விவசாயி பயிர், பூச்சி, விதை அல்லது உரம் பற்றி நிபுணரிடம் தன் மொழியில் கேட்க.",
+   "hinglish": "fasal mein keede lag gaye, kaunsa khaad daalein, kisan salah"
+  },
+  "helpline:pm-kisan": {
+   "en": "PM-KISAN farmer instalment not received, registration, e-KYC or payment status.",
+   "hi": "पीएम-किसान की किस्त नहीं आई, पंजीकरण, ई-केवाईसी या भुगतान की स्थिति।",
+   "mr": "पीएम-किसानचा हप्ता आला नाही, नोंदणी, ई-केवायसी किंवा पेमेंट स्थिती.",
+   "ta": "பிஎம்-கிசான் தவணை வரவில்லை, பதிவு, இ-கேஒய்சி அல்லது பணம் நிலை.",
+   "hinglish": "PM kisan ki kisht nahi aayi, ekyc karna hai"
+  },
+  "helpline:mgnrega": {
+   "en": "MGNREGA rural job card, no work given, wages not paid for NREGA work.",
+   "hi": "मनरेगा जॉब कार्ड, काम नहीं मिला, मनरेगा की मज़दूरी नहीं मिली।",
+   "mr": "मनरेगा जॉब कार्ड, काम मिळाले नाही, मनरेगाची मजुरी मिळाली नाही.",
+   "ta": "நூறு நாள் வேலை அட்டை, வேலை கொடுக்கவில்லை, கூலி வரவில்லை.",
+   "hinglish": "nrega ka paisa nahi mila, job card, kaam nahi diya"
+  },
+  "helpline:lpg-1906": {
+   "en": "Smell of cooking gas, an LPG cylinder leaking.",
+   "hi": "गैस की गंध आ रही है, एलपीजी सिलेंडर लीक हो रहा है।",
+   "mr": "गॅसचा वास येतोय, एलपीजी सिलेंडर गळतोय.",
+   "ta": "சமையல் எரிவாயு வாசனை, எல்பிஜி சிலிண்டர் கசிகிறது.",
+   "hinglish": "gas ki smell aa rahi hai, cylinder leak ho raha"
+  },
+  "helpline:ujjwala": {
+   "en": "Free LPG gas connection for poor women under Ujjwala, refill and connection problems.",
+   "hi": "उज्ज्वला में गरीब महिलाओं को मुफ़्त गैस कनेक्शन, रिफ़िल और कनेक्शन की समस्या।",
+   "mr": "उज्ज्वला अंतर्गत गरीब महिलांना मोफत गॅस कनेक्शन, रिफिल आणि कनेक्शनच्या अडचणी.",
+   "ta": "உஜ்வாலா திட்டத்தில் ஏழைப் பெண்களுக்கு இலவச எரிவாயு இணைப்பு, ரீஃபில் பிரச்சினைகள்.",
+   "hinglish": "ujjwala gas connection free, cylinder refill problem"
+  },
+  "helpline:msedcl-1912": {
+   "en": "No electricity, power cut, a wrong electricity bill in Maharashtra (Mahavitaran).",
+   "hi": "बिजली नहीं है, बिजली कटौती, गलत बिजली बिल, महाराष्ट्र (महावितरण)।",
+   "mr": "वीज नाही, वीज खंडित, चुकीचे वीज बिल (महावितरण).",
+   "ta": "மின்சாரம் இல்லை, மின்வெட்டு, தவறான மின் கட்டணம், மகாராஷ்டிரா.",
+   "hinglish": "light nahi hai, bijli gayi, bill galat aaya, mahavitaran"
+  },
+  "helpline:ration-maharashtra": {
+   "en": "Did not get ration this month, the ration shop refuses grain, gives less wheat or rice, charges more, ration card problems; complaint about the fair price shop in Maharashtra.",
+   "hi": "चालू महीने का राशन कोटा नहीं मिला, सस्ते गल्ले की दुकान ने अनाज देने से इनकार किया, तय मात्रा से कम या तय दाम से अधिक, राशन कार्ड की समस्या; महाराष्ट्र में राशन वितरण की शिकायत।",
+   "mr": "या महिन्याचा धान्याचा कोटा मिळाला नाही, स्वस्त धान्य दुकानात धान्य नाकारले, ठरलेल्यापेक्षा कमी माल किंवा जादा दर, रेशन कार्डची अडचण; महाराष्ट्रातील रेशन वितरणाची तक्रार.",
+   "ta": "இந்த மாத ரேஷன் ஒதுக்கீடு கிடைக்கவில்லை, நியாய விலைக் கடையில் பொருள் மறுப்பு, அளவு குறைவு அல்லது கூடுதல் விலை, ரேஷன் கார்டு பிரச்சினை; மகாராஷ்டிராவில் பொது விநியோக புகார்.",
+   "hinglish": "is mahine ka ration quota nahi mila, sarkari ration dukan ne mana kiya, quota se kam ya rate se zyada, ration card problem, ration ki shikayat"
+  },
+  "helpline:onorc-14445": {
+   "en": "Take ration from any ration shop in India after moving to another city or state with my ration card (One Nation One Ration Card).",
+   "hi": "दूसरे शहर या राज्य में जाकर अपने राशन कार्ड से किसी भी राशन दुकान से राशन लेना (वन नेशन वन राशन कार्ड)।",
+   "mr": "दुसऱ्या शहरात किंवा राज्यात गेल्यावर आपल्या रेशन कार्डवर कोणत्याही दुकानातून रेशन घेणे.",
+   "ta": "வேறு நகரம் அல்லது மாநிலத்துக்குச் சென்ற பிறகு என் ரேஷன் கார்டில் எந்தக் கடையிலும் ரேஷன் வாங்குவது.",
+   "hinglish": "dusre state mein ration lena hai apne card se, ek desh ek ration card"
+  },
+  "helpline:aadhaar-1947": {
+   "en": "Aadhaar card: enrolment, update of name, address or mobile number, a lost Aadhaar, Aadhaar complaints.",
+   "hi": "आधार कार्ड: नामांकन, नाम, पता या मोबाइल नंबर बदलना, आधार खो गया, शिकायत।",
+   "mr": "आधार कार्ड: नोंदणी, नाव, पत्ता किंवा मोबाईल नंबर बदलणे, आधार हरवले, तक्रार.",
+   "ta": "ஆதார் அட்டை: பதிவு, பெயர், முகவரி அல்லது மொபைல் எண் மாற்றம், ஆதார் தொலைந்தது, புகார்.",
+   "hinglish": "aadhaar mein mobile number badalna hai, aadhaar kho gaya"
+  },
+  "helpline:passport": {
+   "en": "Passport application status, appointment at a Passport Seva Kendra, passport complaints.",
+   "hi": "पासपोर्ट आवेदन की स्थिति, पासपोर्ट सेवा केंद्र में अपॉइंटमेंट, शिकायत।",
+   "mr": "पासपोर्ट अर्जाची स्थिती, पासपोर्ट सेवा केंद्रात भेट, तक्रार.",
+   "ta": "பாஸ்போர்ட் விண்ணப்ப நிலை, பாஸ்போர்ட் சேவா கேந்திரா சந்திப்பு, புகார்.",
+   "hinglish": "passport ka status, appointment, passport complaint"
+  },
+  "helpline:income-tax": {
+   "en": "Filing an income tax return online, a tax refund not received, an income tax notice.",
+   "hi": "ऑनलाइन इनकम टैक्स रिटर्न भरना, टैक्स रिफ़ंड नहीं आया, इनकम टैक्स नोटिस।",
+   "mr": "ऑनलाइन आयकर रिटर्न भरणे, कर परतावा आला नाही, आयकर नोटीस.",
+   "ta": "ஆன்லைனில் வருமான வரி தாக்கல், வரி திருப்பம் வரவில்லை, வருமான வரி நோட்டீஸ்.",
+   "hinglish": "ITR file karna hai, refund nahi aaya, income tax notice"
+  },
+  "helpline:voter-1950": {
+   "en": "Voter ID card: register as a new voter at 18, name missing from the voter list, find my polling booth, election complaints.",
+   "hi": "वोटर आईडी: 18 साल पर नया मतदाता पंजीकरण, मतदाता सूची में नाम नहीं, मतदान केंद्र, चुनाव शिकायत।",
+   "mr": "मतदार ओळखपत्र: १८ वर्षांवर नवीन मतदार नोंदणी, यादीत नाव नाही, मतदान केंद्र, निवडणूक तक्रार.",
+   "ta": "வாக்காளர் அடையாள அட்டை: 18 வயதில் புதிய வாக்காளர் பதிவு, பட்டியலில் பெயர் இல்லை, வாக்குச்சாவடி, தேர்தல் புகார்.",
+   "hinglish": "voter id banwana hai, 18 saal ho gaye vote dalna hai, list mein naam nahi"
+  },
+  "helpline:rail-139": {
+   "en": "Problem on a train: complaint, security or medical help during the journey, PNR and train enquiries.",
+   "hi": "ट्रेन में समस्या: शिकायत, सफ़र में सुरक्षा या मेडिकल मदद, पीएनआर और ट्रेन की पूछताछ।",
+   "mr": "रेल्वेत अडचण: तक्रार, प्रवासात सुरक्षा किंवा वैद्यकीय मदत, पीएनआर चौकशी.",
+   "ta": "ரயிலில் பிரச்சினை: புகார், பயணத்தில் பாதுகாப்பு அல்லது மருத்துவ உதவி, பிஎன்ஆர் விசாரணை.",
+   "hinglish": "train mein problem hai, safar mein madad chahiye, PNR status"
+  },
+  "helpline:tourist-1363": {
+   "en": "A tourist in India needing travel information or help in distress.",
+   "hi": "भारत में पर्यटक को यात्रा जानकारी या मुसीबत में मदद चाहिए।",
+   "mr": "भारतातील पर्यटकाला प्रवास माहिती किंवा संकटात मदत हवी.",
+   "ta": "இந்தியாவில் சுற்றுலாப் பயணிக்கு பயணத் தகவல் அல்லது உதவி வேண்டும்.",
+   "hinglish": "tourist hoon, madad chahiye travel mein"
+  },
+  "helpline:swachh-1969": {
+   "en": "Swachh Bharat toilet construction application status and cleanliness mission information.",
+   "hi": "स्वच्छ भारत में शौचालय निर्माण आवेदन की स्थिति और स्वच्छता मिशन की जानकारी।",
+   "mr": "स्वच्छ भारत अंतर्गत शौचालय बांधकाम अर्जाची स्थिती.",
+   "ta": "ஸ்வச் பாரத் கழிப்பறை கட்டும் விண்ணப்ப நிலை.",
+   "hinglish": "toilet banwane ki application ka status, swachh bharat"
+  },
+  "helpline:mumbai-grp-1512": {
+   "en": "Crime, theft, an emergency or a lost person on a Mumbai local train or station.",
+   "hi": "मुंबई लोकल ट्रेन या स्टेशन पर अपराध, चोरी, आपात स्थिति या कोई गुम।",
+   "mr": "मुंबई लोकल ट्रेन किंवा स्टेशनवर गुन्हा, चोरी, आणीबाणी किंवा कोणी हरवले.",
+   "ta": "மும்பை லோக்கல் ரயில் அல்லது நிலையத்தில் குற்றம், திருட்டு, அவசரம் அல்லது யாரோ தொலைந்தார்.",
+   "hinglish": "local train mein chori ho gayi, station pe emergency"
+  },
+  "helpline:best-mumbai": {
+   "en": "Mumbai BEST bus or BEST electricity supply in the island city: bus complaints, power supply problems.",
+   "hi": "मुंबई की बेस्ट बस या द्वीप शहर में बेस्ट बिजली: बस की शिकायत, बिजली की समस्या।",
+   "mr": "मुंबई बेस्ट बस किंवा बेस्ट वीज पुरवठा: बसची तक्रार, विजेची अडचण.",
+   "ta": "மும்பை பெஸ்ட் பேருந்து அல்லது பெஸ்ட் மின் விநியோகம்: பேருந்து புகார், மின் பிரச்சினை.",
+   "hinglish": "BEST bus complaint, BEST bijli problem"
+  },
+  "helpline:mgl-gas-emergency": {
+   "en": "Smell or leak of piped natural gas (PNG) in a Mumbai home.",
+   "hi": "मुंबई के घर में पाइप वाली गैस (पीएनजी) की गंध या रिसाव।",
+   "mr": "मुंबईतील घरात पाईप गॅसचा (पीएनजी) वास किंवा गळती.",
+   "ta": "மும்பை வீட்டில் குழாய் எரிவாயு (பிஎன்ஜி) வாசனை அல்லது கசிவு.",
+   "hinglish": "pipe gas leak ho rahi hai ghar mein"
+  },
+  "civic:maha-ration-grievance": {
+   "en": "Did not get ration this month, the ration shop refuses or gives less grain, ration card problems; ration complaint in Maharashtra.",
+   "hi": "इस महीने राशन नहीं मिला, राशन दुकान मना करती है या कम अनाज देती है, राशन कार्ड की समस्या; महाराष्ट्र में राशन शिकायत।",
+   "mr": "रेशनचा कोटा मिळाला नाही, स्वस्त धान्य दुकानाविरुद्ध तक्रार, रेशन कार्डची अडचण; महाराष्ट्रातील रेशन तक्रार क्रमांक.",
+   "ta": "ரேஷன் ஒதுக்கீடு கிடைக்கவில்லை, நியாய விலைக் கடை மீது புகார், ரேஷன் கார்டு பிரச்சினை; மகாராஷ்டிரா ரேஷன் புகார் எண்.",
+   "hinglish": "rashan nahi mila is mahine, ration dukan wala kam deta hai, ration complaint"
+  },
+  "legal:tele-law": {
+   "en": "Free legal advice from a lawyer by video or phone before going to court, through the nearest Common Service Centre: understand your rights and what to do next.",
+   "hi": "अदालत जाने से पहले नज़दीकी कॉमन सर्विस सेंटर से वीडियो या फ़ोन पर वकील की मुफ़्त कानूनी सलाह: अपने अधिकार और आगे क्या करना है, समझें।",
+   "mr": "न्यायालयात जाण्यापूर्वी जवळच्या कॉमन सर्व्हिस सेंटरमधून व्हिडिओ किंवा फोनवर वकिलाचा मोफत कायदेशीर सल्ला: आपले हक्क आणि पुढे काय करायचे ते समजून घ्या.",
+   "ta": "நீதிமன்றம் செல்லும் முன் அருகிலுள்ள பொது சேவை மையம் வழியாக வீடியோ அல்லது போனில் வழக்கறிஞரின் இலவச சட்ட ஆலோசனை: உங்கள் உரிமைகளையும் அடுத்து என்ன செய்வது என்பதையும் அறியுங்கள்.",
+   "hinglish": "court jaane se pehle CSC centre se video ya phone pe vakil se muft kanooni salah, apne adhikar samjho"
+  }
+ }
+}

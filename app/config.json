@@ -1,0 +1,16 @@
+{
+  "dev-hash": {
+    "threshold": 0.15,
+    "emergency_threshold": 0.6,
+    "use_eligibility": true
+  },
+  "param2": {
+    "threshold": 0.564,
+    "emergency_threshold": 0.7099,
+    "use_eligibility": true,
+    "query_instruction": "Retrieve text based on user query.",
+    "maybe_threshold": 0.538,
+    "use_situations": true,
+    "hybrid_weight": 0.0
+  }
+}

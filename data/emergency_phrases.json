@@ -1,0 +1,18 @@
+{
+  "about": "Fixed emergency phrases, embedded once at startup. If a question is close to one, the 112 card is pinned on top.",
+  "number": "112",
+  "fallback_numbers": ["112", "15100", "1916"],
+  "phrases": {
+    "en": ["there has been an accident, someone is injured", "someone is attacking me, I need help now",
+           "there is a fire in the building", "a person is unconscious and not breathing",
+           "my child is missing", "a woman is being harassed right now, help"],
+    "hi": ["दुर्घटना हो गई है, कोई घायल है", "कोई मुझ पर हमला कर रहा है, मदद चाहिए",
+           "इमारत में आग लगी है", "कोई बेहोश है और सांस नहीं ले रहा", "मेरा बच्चा लापता है"],
+    "mr": ["रस्त्यावर अपघात झाला आहे", "कोणीतरी माझ्यावर हल्ला करत आहे, मदत हवी आहे",
+           "इमारतीला आग लागली आहे", "कोणीतरी बेशुद्ध पडले आहे", "माझे मूल हरवले आहे"],
+    "ta": ["விபத்து நடந்துவிட்டது, ஒருவர் காயமடைந்துள்ளார்", "யாரோ என்னைத் தாக்குகிறார்கள், உதவி தேவை",
+           "கட்டிடத்தில் தீ பிடித்துள்ளது", "ஒருவர் மயக்கமடைந்துள்ளார்", "என் குழந்தை காணவில்லை"],
+    "hinglish": ["accident ho gaya hai, koi ghayal hai", "koi mujh par hamla kar raha hai, madad chahiye",
+                 "building mein aag lagi hai", "koi behosh ho gaya hai"]
+  }
+}

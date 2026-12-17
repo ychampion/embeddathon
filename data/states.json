@@ -1,0 +1,326 @@
+[
+{
+"slug": "andaman-nicobar",
+"en": "Andaman and Nicobar Islands",
+"hi": "अंडमान और निकोबार द्वीपसमूह",
+"aliases": [
+"andaman & nicobar islands",
+"andaman and nicobar",
+"andaman",
+"अंडमान"
+]
+},
+{
+"slug": "andhra-pradesh",
+"en": "Andhra Pradesh",
+"hi": "आंध्र प्रदेश",
+"aliases": [
+"andhra",
+"आंध्र",
+"ஆந்திரா",
+"ஆந்திர பிரதேசம்"
+]
+},
+{
+"slug": "arunachal-pradesh",
+"en": "Arunachal Pradesh",
+"hi": "अरुणाचल प्रदेश",
+"aliases": [
+"arunachal",
+"अरुणाचल"
+]
+},
+{
+"slug": "assam",
+"en": "Assam",
+"hi": "असम",
+"aliases": [
+"আসাম",
+"অসম"
+]
+},
+{
+"slug": "bihar",
+"en": "Bihar",
+"hi": "बिहार",
+"aliases": []
+},
+{
+"slug": "chandigarh",
+"en": "Chandigarh",
+"hi": "चंडीगढ़",
+"aliases": []
+},
+{
+"slug": "chhattisgarh",
+"en": "Chhattisgarh",
+"hi": "छत्तीसगढ़",
+"aliases": [
+"chattisgarh"
+]
+},
+{
+"slug": "dnh-dd",
+"en": "Dadra and Nagar Haveli and Daman and Diu",
+"hi": "दादरा और नगर हवेली और दमन और दीव",
+"aliases": [
+"dadra & nagar haveli and daman & diu",
+"dadra-nagar-haveli-and-daman-diu",
+"dadra & nagar haveli",
+"daman & diu",
+"dadra and nagar haveli",
+"daman and diu",
+"daman",
+"silvassa"
+]
+},
+{
+"slug": "delhi",
+"en": "Delhi",
+"hi": "दिल्ली",
+"aliases": [
+"new delhi",
+"nct of delhi",
+"नई दिल्ली",
+"டெல்லி"
+]
+},
+{
+"slug": "goa",
+"en": "Goa",
+"hi": "गोवा",
+"aliases": []
+},
+{
+"slug": "gujarat",
+"en": "Gujarat",
+"hi": "गुजरात",
+"aliases": [
+"ગુજરાત"
+]
+},
+{
+"slug": "haryana",
+"en": "Haryana",
+"hi": "हरियाणा",
+"aliases": []
+},
+{
+"slug": "himachal-pradesh",
+"en": "Himachal Pradesh",
+"hi": "हिमाचल प्रदेश",
+"aliases": [
+"himachal",
+"हिमाचल"
+]
+},
+{
+"slug": "jammu-kashmir",
+"en": "Jammu and Kashmir",
+"hi": "जम्मू और कश्मीर",
+"aliases": [
+"jammu & kashmir",
+"jammu-and-kashmir",
+"j&k",
+"kashmir",
+"jammu",
+"कश्मीर",
+"जम्मू"
+]
+},
+{
+"slug": "jharkhand",
+"en": "Jharkhand",
+"hi": "झारखंड",
+"aliases": [
+"झारखण्ड"
+]
+},
+{
+"slug": "karnataka",
+"en": "Karnataka",
+"hi": "कर्नाटक",
+"aliases": [
+"ಕರ್ನಾಟಕ",
+"கர்நாடகா",
+"bengaluru",
+"bangalore",
+"கர்நாடகாவில்"
+]
+},
+{
+"slug": "kerala",
+"en": "Kerala",
+"hi": "केरल",
+"aliases": [
+"കേരളം",
+"கேரளா",
+"கேரளாவில்"
+]
+},
+{
+"slug": "ladakh",
+"en": "Ladakh",
+"hi": "लद्दाख",
+"aliases": [
+"leh"
+]
+},
+{
+"slug": "lakshadweep",
+"en": "Lakshadweep",
+"hi": "लक्षद्वीप",
+"aliases": []
+},
+{
+"slug": "madhya-pradesh",
+"en": "Madhya Pradesh",
+"hi": "मध्य प्रदेश",
+"aliases": [
+"madhya-pradesh",
+"mp state"
+]
+},
+{
+"slug": "maharashtra",
+"en": "Maharashtra",
+"hi": "महाराष्ट्र",
+"aliases": [
+"mumbai",
+"pune",
+"मुंबई",
+"पुणे",
+"மகாராஷ்டிரா",
+"மும்பை",
+"bombay",
+"மும்பையில்"
+]
+},
+{
+"slug": "manipur",
+"en": "Manipur",
+"hi": "मणिपुर",
+"aliases": []
+},
+{
+"slug": "meghalaya",
+"en": "Meghalaya",
+"hi": "मेघालय",
+"aliases": []
+},
+{
+"slug": "mizoram",
+"en": "Mizoram",
+"hi": "मिज़ोरम",
+"aliases": [
+"मिजोरम"
+]
+},
+{
+"slug": "nagaland",
+"en": "Nagaland",
+"hi": "नागालैंड",
+"aliases": []
+},
+{
+"slug": "odisha",
+"en": "Odisha",
+"hi": "ओडिशा",
+"aliases": [
+"orissa",
+"ଓଡ଼ିଶା"
+]
+},
+{
+"slug": "puducherry",
+"en": "Puducherry",
+"hi": "पुडुचेरी",
+"aliases": [
+"pondicherry",
+"புதுச்சேரி"
+]
+},
+{
+"slug": "punjab",
+"en": "Punjab",
+"hi": "पंजाब",
+"aliases": [
+"ਪੰਜਾਬ"
+]
+},
+{
+"slug": "rajasthan",
+"en": "Rajasthan",
+"hi": "राजस्थान",
+"aliases": []
+},
+{
+"slug": "sikkim",
+"en": "Sikkim",
+"hi": "सिक्किम",
+"aliases": []
+},
+{
+"slug": "tamil-nadu",
+"en": "Tamil Nadu",
+"hi": "तमिलनाडु",
+"aliases": [
+"tamilnadu",
+"chennai",
+"தமிழ்நாடு",
+"தமிழகம்",
+"சென்னை",
+"तमिल नाडु",
+"தமிழ்நாட்டில்",
+"தமிழ்நாட்டு",
+"தமிழகத்தில்",
+"சென்னையில்"
+]
+},
+{
+"slug": "telangana",
+"en": "Telangana",
+"hi": "तेलंगाना",
+"aliases": [
+"hyderabad",
+"తెలంగాణ"
+]
+},
+{
+"slug": "tripura",
+"en": "Tripura",
+"hi": "त्रिपुरा",
+"aliases": []
+},
+{
+"slug": "uttar-pradesh",
+"en": "Uttar Pradesh",
+"hi": "उत्तर प्रदेश",
+"aliases": [
+"u.p.",
+"lucknow",
+"यूपी"
+]
+},
+{
+"slug": "uttarakhand",
+"en": "Uttarakhand",
+"hi": "उत्तराखंड",
+"aliases": [
+"uttaranchal",
+"उत्तराखण्ड",
+"dehradun"
+]
+},
+{
+"slug": "west-bengal",
+"en": "West Bengal",
+"hi": "पश्चिम बंगाल",
+"aliases": [
+"bengal",
+"kolkata",
+"পশ্চিমবঙ্গ",
+"बंगाल"
+]
+}
+]

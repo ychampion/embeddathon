@@ -1,0 +1,428 @@
+{
+ "before": {
+  "label": "Before: entry texts only",
+  "splits": {
+   "tune": {
+    "answerable": 121,
+    "no_match": 16,
+    "recall_at_1": 0.5041,
+    "recall_at_5": 0.7107,
+    "on_screen": 0.8347,
+    "bm25_recall_at_5": 0.3554,
+    "honest_no_match": 0.9375,
+    "emergency_caught": "1/2"
+   },
+   "heldout": {
+    "answerable": 135,
+    "no_match": 14,
+    "recall_at_1": 0.437,
+    "recall_at_5": 0.6593,
+    "on_screen": 0.763,
+    "bm25_recall_at_5": 0.3407,
+    "honest_no_match": 1.0,
+    "emergency_caught": "4/4"
+   },
+   "added": {
+    "answerable": 11,
+    "no_match": 0,
+    "recall_at_1": 0.0,
+    "recall_at_5": 0.0909,
+    "on_screen": 0.7273,
+    "bm25_recall_at_5": 0.3636,
+    "honest_no_match": null,
+    "emergency_caught": "0/0"
+   },
+   "all": {
+    "answerable": 256,
+    "no_match": 30,
+    "recall_at_1": 0.4688,
+    "recall_at_5": 0.6836,
+    "on_screen": 0.7969,
+    "bm25_recall_at_5": 0.3477,
+    "honest_no_match": 0.9667,
+    "emergency_caught": "5/6"
+   }
+  },
+  "threshold": 0.564,
+  "maybe_threshold": 0.515,
+  "hybrid_weight": 0.0,
+  "use_situations": false,
+  "by_kind_heldout": {
+   "civic": [
+    0.84,
+    0.96
+   ],
+   "emergency": [
+    1.0,
+    1.0
+   ],
+   "helpline": [
+    0.0833,
+    0.1667
+   ],
+   "legal": [
+    0.28,
+    0.28
+   ],
+   "scheme": [
+    0.3768,
+    0.7536
+   ]
+  }
+ },
+ "situations": {
+  "label": "With situation texts (submitted)",
+  "splits": {
+   "tune": {
+    "answerable": 121,
+    "no_match": 16,
+    "recall_at_1": 0.5785,
+    "recall_at_5": 0.8512,
+    "on_screen": 0.8678,
+    "bm25_recall_at_5": 0.4298,
+    "honest_no_match": 0.9375,
+    "emergency_caught": "1/2"
+   },
+   "heldout": {
+    "answerable": 135,
+    "no_match": 14,
+    "recall_at_1": 0.5852,
+    "recall_at_5": 0.8148,
+    "on_screen": 0.8296,
+    "bm25_recall_at_5": 0.4296,
+    "honest_no_match": 1.0,
+    "emergency_caught": "4/4"
+   },
+   "added": {
+    "answerable": 11,
+    "no_match": 0,
+    "recall_at_1": 1.0,
+    "recall_at_5": 1.0,
+    "on_screen": 1.0,
+    "bm25_recall_at_5": 1.0,
+    "honest_no_match": null,
+    "emergency_caught": "0/0"
+   },
+   "all": {
+    "answerable": 256,
+    "no_match": 30,
+    "recall_at_1": 0.582,
+    "recall_at_5": 0.832,
+    "on_screen": 0.8477,
+    "bm25_recall_at_5": 0.4297,
+    "honest_no_match": 0.9667,
+    "emergency_caught": "5/6"
+   }
+  },
+  "threshold": 0.564,
+  "maybe_threshold": 0.538,
+  "hybrid_weight": 0.0,
+  "use_situations": true,
+  "by_kind_heldout": {
+   "civic": [
+    0.84,
+    0.96
+   ],
+   "emergency": [
+    1.0,
+    1.0
+   ],
+   "helpline": [
+    1.0,
+    1.0
+   ],
+   "legal": [
+    0.6,
+    0.72
+   ],
+   "scheme": [
+    0.3913,
+    0.7536
+   ]
+  }
+ },
+ "hybrid-0.05": {
+  "label": "Situations + keyword blend, weight 0.05",
+  "splits": {
+   "tune": {
+    "answerable": 121,
+    "no_match": 16,
+    "recall_at_1": 0.5785,
+    "recall_at_5": 0.8264,
+    "on_screen": 0.8595,
+    "bm25_recall_at_5": 0.4298,
+    "honest_no_match": 0.9375,
+    "emergency_caught": "1/2"
+   },
+   "heldout": {
+    "answerable": 135,
+    "no_match": 14,
+    "recall_at_1": 0.6074,
+    "recall_at_5": 0.837,
+    "on_screen": 0.8667,
+    "bm25_recall_at_5": 0.4296,
+    "honest_no_match": 0.9286,
+    "emergency_caught": "4/4"
+   },
+   "added": {
+    "answerable": 11,
+    "no_match": 0,
+    "recall_at_1": 1.0,
+    "recall_at_5": 1.0,
+    "on_screen": 1.0,
+    "bm25_recall_at_5": 1.0,
+    "honest_no_match": null,
+    "emergency_caught": "0/0"
+   },
+   "all": {
+    "answerable": 256,
+    "no_match": 30,
+    "recall_at_1": 0.5938,
+    "recall_at_5": 0.832,
+    "on_screen": 0.8633,
+    "bm25_recall_at_5": 0.4297,
+    "honest_no_match": 0.9333,
+    "emergency_caught": "5/6"
+   }
+  },
+  "threshold": 0.588,
+  "maybe_threshold": 0.55,
+  "hybrid_weight": 0.05,
+  "use_situations": true,
+  "by_kind_heldout": {
+   "civic": [
+    0.84,
+    0.96
+   ],
+   "emergency": [
+    1.0,
+    1.0
+   ],
+   "helpline": [
+    0.9167,
+    1.0
+   ],
+   "legal": [
+    0.6,
+    0.72
+   ],
+   "scheme": [
+    0.4493,
+    0.7971
+   ]
+  }
+ },
+ "hybrid-0.1": {
+  "label": "Situations + keyword blend, weight 0.1",
+  "splits": {
+   "tune": {
+    "answerable": 121,
+    "no_match": 16,
+    "recall_at_1": 0.595,
+    "recall_at_5": 0.8182,
+    "on_screen": 0.8347,
+    "bm25_recall_at_5": 0.4298,
+    "honest_no_match": 0.9375,
+    "emergency_caught": "1/2"
+   },
+   "heldout": {
+    "answerable": 135,
+    "no_match": 14,
+    "recall_at_1": 0.5852,
+    "recall_at_5": 0.8296,
+    "on_screen": 0.8444,
+    "bm25_recall_at_5": 0.4296,
+    "honest_no_match": 0.8571,
+    "emergency_caught": "4/4"
+   },
+   "added": {
+    "answerable": 11,
+    "no_match": 0,
+    "recall_at_1": 1.0,
+    "recall_at_5": 1.0,
+    "on_screen": 1.0,
+    "bm25_recall_at_5": 1.0,
+    "honest_no_match": null,
+    "emergency_caught": "0/0"
+   },
+   "all": {
+    "answerable": 256,
+    "no_match": 30,
+    "recall_at_1": 0.5898,
+    "recall_at_5": 0.8242,
+    "on_screen": 0.8398,
+    "bm25_recall_at_5": 0.4297,
+    "honest_no_match": 0.9,
+    "emergency_caught": "5/6"
+   }
+  },
+  "threshold": 0.6,
+  "maybe_threshold": 0.563,
+  "hybrid_weight": 0.1,
+  "use_situations": true,
+  "by_kind_heldout": {
+   "civic": [
+    0.76,
+    0.96
+   ],
+   "emergency": [
+    1.0,
+    1.0
+   ],
+   "helpline": [
+    0.8333,
+    0.9167
+   ],
+   "legal": [
+    0.6,
+    0.72
+   ],
+   "scheme": [
+    0.4493,
+    0.7971
+   ]
+  }
+ },
+ "hybrid-0.2": {
+  "label": "Situations + keyword blend, weight 0.2",
+  "splits": {
+   "tune": {
+    "answerable": 121,
+    "no_match": 16,
+    "recall_at_1": 0.4463,
+    "recall_at_5": 0.6612,
+    "on_screen": 0.7769,
+    "bm25_recall_at_5": 0.4298,
+    "honest_no_match": 0.9375,
+    "emergency_caught": "1/2"
+   },
+   "heldout": {
+    "answerable": 135,
+    "no_match": 14,
+    "recall_at_1": 0.4074,
+    "recall_at_5": 0.6667,
+    "on_screen": 0.763,
+    "bm25_recall_at_5": 0.4296,
+    "honest_no_match": 0.8571,
+    "emergency_caught": "4/4"
+   },
+   "added": {
+    "answerable": 11,
+    "no_match": 0,
+    "recall_at_1": 1.0,
+    "recall_at_5": 1.0,
+    "on_screen": 1.0,
+    "bm25_recall_at_5": 1.0,
+    "honest_no_match": null,
+    "emergency_caught": "0/0"
+   },
+   "all": {
+    "answerable": 256,
+    "no_match": 30,
+    "recall_at_1": 0.4258,
+    "recall_at_5": 0.6641,
+    "on_screen": 0.7695,
+    "bm25_recall_at_5": 0.4297,
+    "honest_no_match": 0.9,
+    "emergency_caught": "5/6"
+   }
+  },
+  "threshold": 0.698,
+  "maybe_threshold": 0.63,
+  "hybrid_weight": 0.2,
+  "use_situations": true,
+  "by_kind_heldout": {
+   "civic": [
+    0.4,
+    0.72
+   ],
+   "emergency": [
+    1.0,
+    1.0
+   ],
+   "helpline": [
+    0.6667,
+    0.75
+   ],
+   "legal": [
+    0.56,
+    0.68
+   ],
+   "scheme": [
+    0.2754,
+    0.6087
+   ]
+  }
+ },
+ "hybrid-0.3": {
+  "label": "Situations + keyword blend, weight 0.3",
+  "splits": {
+   "tune": {
+    "answerable": 121,
+    "no_match": 16,
+    "recall_at_1": 0.3554,
+    "recall_at_5": 0.5455,
+    "on_screen": 0.6777,
+    "bm25_recall_at_5": 0.4298,
+    "honest_no_match": 0.9375,
+    "emergency_caught": "1/2"
+   },
+   "heldout": {
+    "answerable": 135,
+    "no_match": 14,
+    "recall_at_1": 0.3407,
+    "recall_at_5": 0.5556,
+    "on_screen": 0.6667,
+    "bm25_recall_at_5": 0.4296,
+    "honest_no_match": 0.8571,
+    "emergency_caught": "4/4"
+   },
+   "added": {
+    "answerable": 11,
+    "no_match": 0,
+    "recall_at_1": 1.0,
+    "recall_at_5": 1.0,
+    "on_screen": 1.0,
+    "bm25_recall_at_5": 1.0,
+    "honest_no_match": null,
+    "emergency_caught": "0/0"
+   },
+   "all": {
+    "answerable": 256,
+    "no_match": 30,
+    "recall_at_1": 0.3477,
+    "recall_at_5": 0.5508,
+    "on_screen": 0.6719,
+    "bm25_recall_at_5": 0.4297,
+    "honest_no_match": 0.9,
+    "emergency_caught": "5/6"
+   }
+  },
+  "threshold": 0.798,
+  "maybe_threshold": 0.685,
+  "hybrid_weight": 0.3,
+  "use_situations": true,
+  "by_kind_heldout": {
+   "civic": [
+    0.36,
+    0.72
+   ],
+   "emergency": [
+    1.0,
+    1.0
+   ],
+   "helpline": [
+    0.6667,
+    0.75
+   ],
+   "legal": [
+    0.52,
+    0.6
+   ],
+   "scheme": [
+    0.1739,
+    0.4203
+   ]
+  }
+ }
+}

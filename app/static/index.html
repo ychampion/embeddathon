@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ask in your language and find the official government scheme, free legal aid, helpline or city service that fits.">
+<meta name="theme-color" content="#0a5a49">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<title>India Help Me — the official service for your need</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Tamil:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f5f1; --surface: #ecebe4; --surface-2: #e2e0d7; --ink: #1c1c1a; --muted: #5a5953;
+    --hair: #d6d4ca; --accent: #0a5a49; --accent-2: #084839; --accent-soft: #dbe8e2; --on-accent: #ffffff;
+    --warn-bg: #f2e2cf; --warn-ink: #74370a; --sos: #b3261e; --on-sos: #ffffff; --no-bg: #efe3e1; --no-ink: #7a2a22;
+    --fs: 16px;
+  }
+  html.big { --fs: 19px; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font-family: "Instrument Sans", "Noto Sans Devanagari", "Noto Sans Tamil", system-ui, sans-serif;
+         font-size: var(--fs); line-height: 1.5; -webkit-text-size-adjust: 100%; }
+  main { max-width: 700px; margin: 0 auto; padding: 16px 16px 56px; }
+  a { color: var(--accent); }
+  button { font: inherit; color: inherit; }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .brand { font-size: 1.25em; font-weight: 600; letter-spacing: -0.01em; margin: 0; }
+  .brand small { font-weight: 400; color: var(--muted); font-size: 0.6em; margin-left: 6px; }
+  .tabs { display: flex; gap: 2px; align-items: center; flex-wrap: wrap; }
+  .tabs a, .tabs button { text-decoration: none; color: var(--muted); font-size: 0.875em; padding: 5px 9px; border-radius: 6px; border: 0; background: none; cursor: pointer; }
+  .tabs a[aria-current="page"] { background: var(--surface); color: var(--ink); }
+  .tabs a:hover, .tabs button:hover { color: var(--ink); }
+  .lede { margin: 14px 0 14px; font-size: 1.125em; line-height: 1.4; font-weight: 500; }
+  .lede span { color: var(--muted); font-weight: 400; display: block; font-size: 0.85em; margin-top: 4px; }
+  .dev { background: var(--warn-bg); color: var(--warn-ink); padding: 8px 12px; border-radius: 8px; font-size: 0.8em; margin: 10px 0 0; }
+  form { display: flex; gap: 8px; }
+  input[type=search], input[type=number] { font: inherit; border: 0; border-radius: 12px; background: var(--surface); color: var(--ink);
+       outline: none; -webkit-appearance: none; }
+  input[type=search] { flex: 1; min-width: 0; font-size: 1.06em; padding: 14px; }
+  input::placeholder { color: var(--muted); }
+  input:focus { background: var(--surface-2); }
+  .btn { font-weight: 600; border: 0; border-radius: 12px; padding: 0 20px; min-height: 50px; background: var(--accent);
+         color: var(--on-accent); cursor: pointer; }
+  .btn:hover, .btn:focus-visible { background: var(--accent-2); outline: none; }
+  .filters { display: flex; gap: 8px; margin: 10px 0 0; flex-wrap: wrap; align-items: center; }
+  select { font: inherit; font-size: 0.875em; border: 0; border-radius: 8px; padding: 8px 10px; background: var(--surface); color: var(--ink); outline: none; max-width: 100%; }
+  select:focus { background: var(--surface-2); }
+  .chipbtn { border: 0; border-radius: 8px; padding: 8px 10px; background: var(--surface); cursor: pointer; font-size: 0.875em; }
+  .chipbtn:hover, .chipbtn:focus-visible { background: var(--surface-2); outline: none; }
+  .chipbtn[aria-pressed="true"], .chipbtn[aria-expanded="true"] { background: var(--accent); color: var(--on-accent); }
+  .me { background: var(--surface); border-radius: 12px; padding: 12px 14px; margin: 10px 0 0; }
+  .me .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 8px 0; }
+  .me .row > span { font-size: 0.875em; color: var(--muted); min-width: 92px; }
+  .me .chipbtn { background: var(--bg); }
+  .me .chipbtn:hover { background: var(--surface-2); }
+  .me .chipbtn[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+  .me select, .me input { background: var(--bg); }
+  .me input[type=number] { width: 84px; padding: 8px 10px; font-size: 0.875em; border-radius: 8px; }
+  .me p { margin: 6px 0 0; font-size: 0.8em; color: var(--muted); }
+  .try { margin: 22px 0 6px; font-size: 0.8em; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+  .examples { display: grid; gap: 6px; }
+  .ex { display: flex; gap: 10px; align-items: baseline; text-align: left; background: var(--surface); border: 0; border-radius: 10px; padding: 10px 12px; cursor: pointer; }
+  .ex:hover, .ex:focus-visible { background: var(--surface-2); outline: none; }
+  .ex .lang { flex: none; width: 74px; font-size: 0.75em; color: var(--muted); }
+  .ex .t { flex: 1; }
+  .covers { margin: 22px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .cover { background: var(--surface); border-radius: 10px; padding: 10px 12px; font-size: 0.875em; }
+  .cover b { display: block; font-size: 1.3em; font-weight: 600; }
+  .how { margin: 22px 0 0; font-size: 0.875em; color: var(--muted); }
+  .how ol { margin: 6px 0 0; padding-left: 20px; }
+  .status { color: var(--muted); font-size: 0.875em; margin: 18px 0 6px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .badge { background: var(--surface-2); border-radius: 6px; padding: 2px 8px; font-size: 0.8em; color: var(--ink); }
+  .linkbtn { background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; font-size: inherit; text-decoration: underline; }
+  .card { background: var(--surface); border-radius: 14px; padding: 16px; margin: 10px 0; }
+  .card.sos { background: var(--sos); color: var(--on-sos); }
+  .kind { font-size: 0.75em; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 6px; display: flex; justify-content: space-between; gap: 8px; }
+  .sos .kind, .sos .src, .sos a, .sos .why { color: var(--on-sos); }
+  .card h2 { font-size: 1.125em; line-height: 1.3; margin: 0; font-weight: 600; }
+  .card .alt { color: var(--muted); font-size: 0.94em; margin: 2px 0 0; }
+  .sos .alt { color: var(--on-sos); }
+  .why { margin: 10px 0 0; font-size: 0.875em; color: var(--muted); }
+  .why b { font-weight: 600; color: var(--ink); }
+  .why q { color: var(--ink); background: var(--accent-soft); border-radius: 4px; padding: 0 3px; quotes: "“" "”"; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .sos .why q, .sos .why b { background: rgba(255,255,255,0.18); color: var(--on-sos); }
+  .summary { margin: 10px 0 0; }
+  .summary mark { background: var(--accent-soft); color: inherit; border-radius: 4px; padding: 0 2px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .sos .summary mark { background: rgba(255,255,255,0.18); }
+  .summary.clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .more { background: none; border: 0; padding: 0; font-size: 0.875em; color: var(--accent); cursor: pointer; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .call, .open { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 0.94em; }
+  .call { background: var(--accent); color: var(--on-accent); }
+  .call:hover { background: var(--accent-2); }
+  .open { background: var(--accent-soft); color: var(--accent-2); }
+  .sos .call { background: var(--on-sos); color: var(--sos); }
+  .sos .open { background: rgba(255,255,255,0.18); color: var(--on-sos); }
+  .facts { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+  .fact { font-size: 0.75em; background: var(--bg); border-radius: 6px; padding: 2px 8px; color: var(--muted); }
+  .fact.yes { background: var(--accent-soft); color: var(--accent-2); }
+  .fact.no { background: var(--no-bg); color: var(--no-ink); }
+  .unverified { color: var(--warn-ink); font-size: 0.8em; margin-top: 8px; }
+  details { margin-top: 10px; border-top: 1px solid var(--hair); padding-top: 8px; }
+  details + details { border-top: 0; margin-top: 0; }
+  .sos details { border-color: rgba(255,255,255,0.3); }
+  summary { cursor: pointer; font-size: 0.875em; font-weight: 500; padding: 4px 0; }
+  details p { white-space: pre-line; font-size: 0.875em; color: var(--muted); margin: 6px 0 0; }
+  .docs { list-style: none; padding: 0; margin: 6px 0 0; font-size: 0.875em; }
+  .docs li { padding: 3px 0; }
+  .docs label { display: flex; gap: 8px; align-items: center; cursor: pointer; }
+  .docs input { width: 18px; height: 18px; accent-color: var(--accent); }
+  .docs .hi { color: var(--muted); }
+  .tools { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; font-size: 0.8em; }
+  .tools a, .tools button { color: var(--accent); background: none; border: 0; padding: 4px 0; cursor: pointer; text-decoration: none; font-weight: 500; }
+  .sos .tools a, .sos .tools button { color: var(--on-sos); }
+  .src { font-size: 0.75em; color: var(--muted); margin-top: 8px; }
+  .nomatch { background: var(--surface); border-radius: 14px; padding: 16px; margin: 10px 0; }
+  .nomatch h2 { font-size: 1.06em; margin: 0 0 4px; }
+  .nomatch p { margin: 0; color: var(--muted); font-size: 0.875em; }
+  .nfy { margin-top: 16px; border-top: 1px solid var(--hair); }
+  .nfy > summary { color: var(--muted); }
+  .nfy .card { background: var(--bg); padding: 12px 0; margin: 4px 0; border-radius: 0; }
+  .error { background: var(--warn-bg); color: var(--warn-ink); border-radius: 12px; padding: 12px 14px; margin: 14px 0; }
+  .skeleton { background: var(--surface); border-radius: 14px; height: 120px; margin: 10px 0; animation: pulse 1.2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: 0.55; } }
+  .steps { display: grid; gap: 8px; margin: 8px 0 0; counter-reset: s; }
+  .step { background: var(--surface); border-radius: 12px; padding: 12px 14px; display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center; }
+  .step h3 { margin: 0; font-size: 0.94em; font-weight: 600; }
+  .step h3::before { counter-increment: s; content: counter(s) ". "; color: var(--muted); }
+  .step .q { font-size: 0.94em; }
+  .step .look { grid-column: 1 / -1; font-size: 0.8em; color: var(--muted); }
+  .step .btn { min-height: 40px; padding: 0 14px; font-size: 0.875em; grid-row: 1 / span 2; grid-column: 2; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.875em; margin: 8px 0 12px; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--hair); vertical-align: middle; }
+  th { font-weight: 600; font-size: 0.8em; color: var(--muted); }
+  td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .bar { height: 10px; background: var(--surface-2); border-radius: 5px; min-width: 70px; position: relative; overflow: hidden; }
+  .bar i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--accent); border-radius: 5px; }
+  .bar i.b { background: var(--muted); opacity: 0.45; }
+  .kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0; }
+  .kpi { background: var(--surface); border-radius: 10px; padding: 10px 12px; font-size: 0.8em; color: var(--muted); }
+  .kpi b { display: block; font-size: 1.6em; color: var(--ink); font-weight: 600; }
+  .note { color: var(--muted); font-size: 0.875em; }
+  h3.sec { font-size: 0.94em; margin: 22px 0 4px; }
+  footer { margin-top: 36px; color: var(--muted); font-size: 0.75em; line-height: 1.5; }
+  @media (min-width: 640px) { .examples { grid-template-columns: 1fr 1fr; } .covers, .kpis { grid-template-columns: repeat(4, 1fr); } }
+  @media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
+  @media print {
+    body { background: #fff; } main { max-width: none; padding: 0; }
+    body.print-one main > *:not(#search-view), body.print-one #search-view > *:not(#out), body.print-one #out > *:not(.printing) { display: none !important; }
+    body.print-one .card.printing { background: #fff; color: #000; padding: 0; }
+    .tools, .more, .nfy { display: none !important; }
+    details { display: block; } details > * { display: block !important; }
+    .summary.clamp { -webkit-line-clamp: unset; display: block; }
+    .call, .open { padding: 0; min-height: 0; background: none !important; color: #000 !important; text-decoration: underline; }
+    .open::after { content: " — " attr(href); font-weight: 400; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <p class="brand">India Help Me</p>
+    <nav class="tabs">
+      <a href="/" id="nav-search" aria-current="page">Search</a><a href="#demo" id="nav-demo">Demo</a><a href="#saved" id="nav-saved">Saved</a><a href="#eval" id="nav-eval">How well it works</a>
+      <button type="button" id="textsize" aria-pressed="false" title="Larger text">A+</button>
+    </nav>
+  </div>
+  <div id="dev" class="dev" hidden></div>
+  <div id="offline" class="dev" hidden>You are offline. Saved services and their numbers still work.</div>
+
+  <section id="search-view">
+    <p class="lede">Describe your problem in your own words.
+      <span>English, हिन्दी, मराठी, தமிழ் or Hinglish. You get the official scheme, free legal aid, helpline or city service that fits, with its number and official link.</span></p>
+    <form id="f" role="search">
+      <input id="q" type="search" placeholder="e.g. my landlord won't return my deposit" autocomplete="off" enterkeyhint="search" aria-label="Describe your problem">
+      <button class="btn" type="submit" id="go">Find</button>
+    </form>
+    <div class="filters">
+      <select id="state" aria-label="Your state"><option value="all">All of India</option></select>
+      <select id="kind" aria-label="Type of service">
+        <option value="all">All types</option><option value="scheme">Government schemes</option>
+        <option value="legal_aid">Free legal aid</option><option value="helpline">Helplines</option>
+        <option value="civic_service">City services</option>
+      </select>
+      <button type="button" class="chipbtn" id="me-toggle" aria-expanded="false" aria-controls="me">About me (optional)</button>
+    </div>
+    <div class="me" id="me" hidden>
+      <div class="row"><span>Age</span><input type="number" id="age" min="0" max="120" inputmode="numeric" placeholder="years" aria-label="Your age in years"></div>
+      <div class="row"><span>I am</span>
+        <button type="button" class="chipbtn" data-gender="woman" aria-pressed="false">a woman</button>
+        <button type="button" class="chipbtn" data-gender="man" aria-pressed="false">a man</button></div>
+      <div class="row"><span>Family income</span>
+        <select id="income" aria-label="Family income per year">
+          <option value="">Prefer not to say</option><option value="0-100000">Under ₹1 lakh a year</option>
+          <option value="100000-250000">₹1 – 2.5 lakh a year</option><option value="250000-500000">₹2.5 – 5 lakh a year</option>
+          <option value="500000-800000">₹5 – 8 lakh a year</option><option value="800000-">Over ₹8 lakh a year</option>
+        </select></div>
+      <div class="row" id="groups"><span>Also true</span></div>
+      <p>Stays on this phone. It is only used to check each scheme's stated rules (age, women only, income limit) with plain rules, and to mark what fits you. <button type="button" class="linkbtn" id="me-clear">Clear</button></p>
+    </div>
+    <div id="home">
+      <p class="try">Try asking</p>
+      <div class="examples" id="examples"></div>
+      <div class="covers" id="covers"></div>
+      <div class="how"><b>How it works.</b>
+        <ol><li>Your words are turned into a meaning vector by the Param 2 Embedding model, which understands Indian languages.</li>
+        <li>That vector is compared with every official entry. The closest ones are shown, each with its own official text, number and link. Nothing is written by AI.</li>
+        <li>If nothing is close enough, it says so and gives general helplines instead of guessing.</li></ol></div>
+    </div>
+    <div id="out" aria-live="polite"></div>
+  </section>
+
+  <section id="demo-view" hidden>
+    <p class="lede">Guided demo<span>Each step runs a real search. Tap Run, then look for the point under it.</span></p>
+    <div class="steps" id="steps"></div>
+  </section>
+
+  <section id="saved-view" hidden>
+    <p class="lede">Saved services<span>Kept on this phone, so the numbers and links work even without internet.</span></p>
+    <div id="saved"></div>
+  </section>
+
+  <section id="eval-view" hidden>
+    <p class="lede">How well it works<span>Measured on questions written the way residents ask, in five languages, with the right official answer marked for each.</span></p>
+    <div id="eval"></div>
+  </section>
+
+  <footer id="credit">Scheme data: myScheme, Government of India. Legal aid: NALSA and State Legal Services Authorities. Helplines and city services: official government websites. Every card links to its source. Matching uses only the Param 2 Embedding model; no text is generated.</footer>
+</main>
+<script>
+let EXAMPLES = [], DEMO = [];  // from /demo.json, shared with prep/warm_cache.py
+const GROUPS = [["student", "Student"], ["farmer", "Farmer"], ["worker", "Worker / labourer"], ["disability", "Person with disability"],
+                ["senior", "Senior citizen"], ["sc_st", "SC / ST"], ["obc", "OBC"], ["minority", "Minority"], ["bpl", "BPL card"]];
+// Fixed interface labels (written once by us, not generated). Devanagari questions get Hindi labels.
+const L = {
+  en: {call: "Call", open: "Official page", who: "Who can apply", how: "How to apply", gets: "What you get", more: "More", less: "Less",
+       none: "No exact service found", noneSub: "Try saying it differently, or call one of these general helplines.",
+       maybe: "These might help", maybeSub: "Not an exact match. Read each one to check it fits, or call a general helpline below.",
+       unv: "Number not confirmed on an official page.", src: "Source", checked: "checked", sos: "Emergency",
+       results: n => `${n} matching services`, online: "Apply online", offline: "Apply in person", both: "Online or in person",
+       why: "Matched on", docs: "Documents to keep ready", docsNote: "Named in the scheme's text. Check the official page for the full list.",
+       share: "Share on WhatsApp", print: "Print", save: "Save", saved: "Saved", nfy: n => `Probably not for you (${n})`,
+       fits: "Fits you", rules: "From the scheme's text",
+       kind: {scheme: "Government scheme", legal_aid: "Free legal aid", helpline: "Helpline", civic_service: "City service"},
+       women: "Women only", age: "Age", upto: "up to", income: "Family income up to", lakh: "lakh", forw: "For"},
+  hi: {call: "कॉल करें", open: "आधिकारिक पेज", who: "कौन आवेदन कर सकता है", how: "आवेदन कैसे करें", gets: "क्या मिलेगा", more: "और पढ़ें", less: "कम",
+       none: "कोई सटीक सेवा नहीं मिली", noneSub: "अलग शब्दों में पूछें, या इनमें से किसी हेल्पलाइन पर कॉल करें।",
+       maybe: "ये काम आ सकती हैं", maybeSub: "सटीक मेल नहीं है। हर सेवा पढ़कर देखें कि आप पर लागू है या नहीं, या नीचे दी गई हेल्पलाइन पर कॉल करें।",
+       unv: "यह नंबर किसी आधिकारिक पेज पर पुष्ट नहीं है।", src: "स्रोत", checked: "जाँचा गया", sos: "आपातकाल",
+       results: n => `${n} मिलती-जुलती सेवाएँ`, online: "ऑनलाइन आवेदन", offline: "कार्यालय जाकर आवेदन", both: "ऑनलाइन या कार्यालय",
+       why: "इस वाक्य से मिला", docs: "ये दस्तावेज़ तैयार रखें", docsNote: "योजना के पाठ में लिखे हैं। पूरी सूची आधिकारिक पेज पर देखें।",
+       share: "WhatsApp पर भेजें", print: "प्रिंट", save: "सेव करें", saved: "सेव है", nfy: n => `शायद आपके लिए नहीं (${n})`,
+       fits: "आप पर लागू", rules: "योजना के पाठ से",
+       kind: {scheme: "सरकारी योजना", legal_aid: "मुफ़्त कानूनी सहायता", helpline: "हेल्पलाइन", civic_service: "नगर सेवा"},
+       women: "केवल महिलाएँ", age: "आयु", upto: "तक", income: "पारिवारिक आय तक", lakh: "लाख", forw: "किसके लिए"},
+  ta: {call: "அழைக்க", open: "அதிகாரப்பூர்வ பக்கம்", who: "யார் விண்ணப்பிக்கலாம்", how: "விண்ணப்பிப்பது எப்படி", gets: "என்ன கிடைக்கும்", more: "மேலும்", less: "குறைவு",
+       none: "சரியான சேவை கிடைக்கவில்லை", noneSub: "வேறு வார்த்தைகளில் கேளுங்கள், அல்லது இந்த உதவி எண்களை அழையுங்கள்.",
+       maybe: "இவை உதவலாம்", maybeSub: "சரியான பொருத்தம் இல்லை. ஒவ்வொன்றும் உங்களுக்குப் பொருந்துமா என்று படித்துப் பாருங்கள், அல்லது கீழே உள்ள உதவி எண்களை அழையுங்கள்.",
+       unv: "இந்த எண் அதிகாரப்பூர்வ பக்கத்தில் உறுதிப்படுத்தப்படவில்லை.", src: "ஆதாரம்", checked: "சரிபார்த்தது", sos: "அவசரம்",
+       results: n => `${n} பொருத்தமான சேவைகள்`, online: "ஆன்லைனில் விண்ணப்பம்", offline: "நேரில் விண்ணப்பம்", both: "ஆன்லைன் அல்லது நேரில்",
+       why: "பொருந்திய வாக்கியம்", docs: "தயாராக வைக்க வேண்டிய ஆவணங்கள்", docsNote: "திட்டத்தின் உரையில் குறிப்பிடப்பட்டவை. முழு பட்டியல் அதிகாரப்பூர்வ பக்கத்தில்.",
+       share: "WhatsApp-ல் பகிர", print: "அச்சிட", save: "சேமி", saved: "சேமிக்கப்பட்டது", nfy: n => `உங்களுக்கு பொருந்தாமல் இருக்கலாம் (${n})`,
+       fits: "உங்களுக்கு பொருந்துகிறது", rules: "திட்டத்தின் உரையிலிருந்து",
+       kind: {scheme: "அரசு திட்டம்", legal_aid: "இலவச சட்ட உதவி", helpline: "உதவி எண்", civic_service: "நகர சேவை"},
+       women: "பெண்களுக்கு மட்டும்", age: "வயது", upto: "வரை", income: "குடும்ப வருமானம் வரை", lakh: "லட்சம்", forw: "யாருக்கு"},
+};
+const KIND = {scheme: "Government scheme", legal_aid: "Free legal aid", helpline: "Helpline", civic_service: "City service",
+              legal: "Free legal aid", civic: "City service", emergency: "Emergency"};
+const GROUP_LABEL = Object.fromEntries(GROUPS);
+const GROUP_I18N = {
+  hi: {student: "विद्यार्थी", farmer: "किसान", worker: "श्रमिक", disability: "दिव्यांग", senior: "वरिष्ठ नागरिक", sc_st: "SC / ST", obc: "OBC", minority: "अल्पसंख्यक", bpl: "BPL कार्ड"},
+  ta: {student: "மாணவர்", farmer: "விவசாயி", worker: "தொழிலாளர்", disability: "மாற்றுத்திறனாளி", senior: "மூத்த குடிமக்கள்", sc_st: "SC / ST", obc: "OBC", minority: "சிறுபான்மையினர்", bpl: "BPL அட்டை"}};
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => (s ?? "").toString().replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tel = n => (n || "").toString().replace(/[^0-9+]/g, "");
+const labelsFor = lang => lang === "Tamil" ? L.ta : lang === "Hindi or Marathi" ? L.hi : L.en;
+const store = {get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
+               set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }};
+let INFO = {states: [], docs: {}};
+let STATE_NAME = {national: "All India", mumbai: "Mumbai"};
+let LAST = {};
+const CARDS = {};  // every card shown this visit, so Save works from any view
+
+function mode(m, t) {
+  const v = (m || "").toLowerCase();
+  if (v.includes("online") && v.includes("offline")) return t.both;
+  if (v.includes("online")) return t.online;
+  if (v.includes("offline")) return t.offline;
+  return null;
+}
+function ruleChips(c, t) {
+  const r = c.rules || {}, fits = new Set(c.fits || []), fails = new Set(c.fails || []), out = [];
+  const lang = t === L.hi ? "hi" : t === L.ta ? "ta" : "en";
+  const cls = (ok, bad) => bad ? " no" : ok ? " yes" : "";
+  const money = n => n >= 100000 ? `₹${+(n / 100000).toFixed(2)} ${t.lakh}` : `₹${n.toLocaleString("en-IN")}`;
+  if (r.women_only) out.push([t.women, cls(fits.has("women_only"), fails.has("women_only"))]);
+  if (r.min_age != null || r.max_age != null) {
+    const a = r.min_age != null && r.max_age != null ? `${t.age} ${r.min_age}–${r.max_age}` : r.min_age != null ? `${t.age} ${r.min_age}+` : `${t.age} ${lang === "en" ? t.upto + " " + r.max_age : r.max_age + " " + t.upto}`;
+    out.push([a, cls(fits.has("age"), fails.has("too_young") || fails.has("too_old"))]);
+  }
+  if (r.max_income) out.push([lang === "en" ? `${t.income} ${money(r.max_income)}` : `${t.income}: ${money(r.max_income)}`, cls(fits.has("income"), fails.has("income"))]);
+  for (const g of r.groups || []) if (GROUP_LABEL[g]) out.push([`${t.forw}: ${(GROUP_I18N[lang] || {})[g] || GROUP_LABEL[g]}`, cls(fits.has("group:" + g), false)]);
+  return out;
+}
+function shareText(c) {
+  const nums = [c.number, ...(c.alt_numbers || [])].filter(Boolean).slice(0, 2);
+  return [c.name_en, c.name_hi, nums.length ? "Call: " + nums.join(", ") : "", c.official_url || "", "Found with India Help Me"].filter(Boolean).join("\n");
+}
+
+function card(c, t, i, opts = {}) {
+  const sos = c.pinned === "emergency";
+  const nums = [c.number, ...(c.alt_numbers || [])].filter(Boolean).slice(0, 3);
+  const calls = nums.map(n => `<a class="call" href="tel:${tel(n)}">${t.call} ${esc(n)}</a>`).join("");
+  const open = /^https?:\/\//i.test(c.official_url || "") ? `<a class="open" href="${esc(c.official_url)}" target="_blank" rel="noopener">${t.open}</a>` : "";
+  const place = STATE_NAME[c.jurisdiction] || c.jurisdiction;
+  const facts = [place, mode(c.application_mode, t), c.hours].filter(Boolean).map(f => `<span class="fact">${esc(f)}</span>`).join("")
+    + ruleChips(c, t).map(([txt, k]) => `<span class="fact${k}" title="${t.rules}">${esc(txt)}</span>`).join("");
+  // Hindi and Marathi askers see the scheme's own Hindi text first where myScheme has it.
+  const hi = t === L.hi;
+  const pick = f => (hi && c[f + "_hi"]) || c[f + "_en"];
+  const name = hi && c.name_hi ? c.name_hi : c.name_en, altName = name === c.name_en ? c.name_hi : c.name_en;
+  const summary = pick("summary"), benefits = pick("benefits"), elig = pick("eligibility"), howTo = pick("how_to");
+  const long = (summary || "").length > 180;
+  const docs = (c.docs || []).map(d => INFO.docs[d] ? `<li><label><input type="checkbox"> ${esc(INFO.docs[d].en)} <span class="hi">· ${esc(INFO.docs[d].hi)}</span></label></li>` : "").join("");
+  const isSaved = !!store.get("saved", {})[c.id];
+  CARDS[c.id] = c;
+  return `<article class="card${sos ? " sos" : ""}" data-id="${esc(c.id)}">
+    <div class="kind"><span>${sos ? t.sos : esc((t.kind || {})[c.kind] || KIND[c.kind] || c.kind)}</span></div>
+    <h2>${esc(name)}</h2>${altName ? `<p class="alt">${esc(altName)}</p>` : ""}
+    ${opts.noWhy ? "" : `<p class="why" data-why="${esc(c.id)}" hidden></p>`}
+    ${summary ? `<p class="summary${long ? " clamp" : ""}" id="s${i}">${esc(summary)}</p>
+      ${long ? `<button class="more" data-t="s${i}" data-more="${t.more}" data-less="${t.less}">${t.more}</button>` : ""}` : ""}
+    <div class="actions">${calls}${open}</div>
+    ${nums.length && c.verified === false ? `<div class="unverified">${t.unv}</div>` : ""}
+    ${facts ? `<div class="facts">${facts}</div>` : ""}
+    ${benefits ? `<details><summary>${t.gets}</summary><p>${esc(benefits)}</p></details>` : ""}
+    ${elig ? `<details><summary>${t.who}</summary><p>${esc(elig)}</p></details>` : ""}
+    ${docs ? `<details><summary>${t.docs}</summary><ul class="docs">${docs}</ul><p>${t.docsNote}</p></details>` : ""}
+    ${howTo ? `<details><summary>${t.how}</summary><p>${esc(howTo)}</p></details>` : ""}
+    <div class="tools">
+      <a href="https://wa.me/?text=${encodeURIComponent(shareText(c))}" target="_blank" rel="noopener">${t.share}</a>
+      <button type="button" data-print="${esc(c.id)}">${t.print}</button>
+      <button type="button" data-save="${esc(c.id)}" aria-pressed="${isSaved}">${isSaved ? t.saved : t.save}</button>
+    </div>
+    <div class="src">${t.src}: ${esc(c.source_name || "")}${c.retrieved_on ? ` · ${t.checked} ${esc(c.retrieved_on)}` : ""}${c.note ? ` · ${esc(c.note)}` : ""}${c.score != null && !sos ? ` · match ${Number(c.score).toFixed(2)}` : ""}</div>
+  </article>`;
+}
+
+// The About-me check runs here in the browser: the person's details never leave the phone.
+// It reads each scheme's rules (taken from its own text when the data was built) and marks what fits.
+function fit(c, p) {
+  const r = c.rules || {}, yes = [], no = [];
+  if (!profileActive(p)) return {yes, no};
+  const age = p.age === "" ? null : +p.age;
+  // Income is a band: it rules a scheme out only if the band starts above the limit, and fits only if it ends within it.
+  const [incLo, incHi] = typeof p.income === "string" && p.income.includes("-")
+    ? p.income.split("-").map(x => x === "" ? Infinity : +x) : [null, null];
+  if (r.women_only) { if (p.gender === "man") no.push("women_only"); else if (p.gender === "woman") yes.push("women_only"); }
+  if (age != null && (r.min_age != null || r.max_age != null)) {
+    if (r.min_age != null && age < r.min_age) no.push("too_young");
+    else if (r.max_age != null && age > r.max_age) no.push("too_old");
+    else yes.push("age");
+  }
+  if (incLo != null && r.max_income) { if (incLo >= r.max_income) no.push("income"); else if (incHi <= r.max_income) yes.push("income"); }
+  for (const g of r.groups || []) if (p.groups.includes(g)) yes.push("group:" + g);
+  return {yes, no};
+}
+function splitByFit(cards, p, k) {
+  const shown = [], nfy = [];
+  for (const c of cards) {
+    if (c.pinned) { shown.push(c); continue; }
+    const {yes, no} = fit(c, p);
+    c.fits = yes; c.fails = no;
+    if (no.length) { if (shown.length < k && nfy.length < 3) nfy.push(c); }
+    else if (shown.length < k) shown.push(c);
+  }
+  return {shown, nfy};
+}
+function profile() {
+  const p = store.get("me", {});
+  return {age: p.age ?? "", gender: p.gender || "", income: p.income ?? "", groups: p.groups || []};
+}
+function profileActive(p) { return p.age !== "" || p.gender || p.income !== "" || p.groups.length; }
+function renderMe() {
+  const p = profile();
+  $("#age").value = p.age;
+  $$("[data-gender]").forEach(b => b.setAttribute("aria-pressed", b.dataset.gender === p.gender));
+  $("#income").value = typeof p.income === "string" && p.income.includes("-") ? p.income : "";
+  $$("[data-group]").forEach(b => b.setAttribute("aria-pressed", p.groups.includes(b.dataset.group)));
+  $("#me-toggle").textContent = profileActive(p) ? "About me ✓" : "About me (optional)";
+}
+function saveMe(patch) { store.set("me", {...profile(), ...patch}); renderMe(); }
+
+async function run(q, opts = {}) {
+  showView("search");
+  $("#q").value = q;
+  $("#home").hidden = true;
+  $("#out").innerHTML = `<div class="skeleton"></div><div class="skeleton"></div>`;
+  const p = profile();
+  const params = new URLSearchParams({q, state: $("#state").value, kind: $("#kind").value, k: 15});
+  if (opts.noDetect) params.set("detect", "false");
+  history.replaceState(null, "", "?" + new URLSearchParams({q}).toString());
+  let r;
+  try {
+    const res = await fetch("/api/search?" + params);
+    if (res.status === 503) {
+      $("#out").innerHTML = `<div class="error">New questions cannot be searched right now: the Param 2 model service is not reachable. The questions under <a href="#demo">Demo</a> and on the home page still work. If you need urgent help, call <a href="tel:112">112</a>.</div>`;
+      return;
+    }
+    if (!res.ok) throw new Error(res.status);
+    r = await res.json();
+  } catch (e) {
+    $("#out").innerHTML = `<div class="error">Search is not available right now${navigator.onLine ? "" : " (you are offline)"}. If you need urgent help, call <a href="tel:112">112</a>. Your saved services are under <a href="#saved">Saved</a>.</div>`;
+    return;
+  }
+  const t = labelsFor(r.language);
+  LAST = {t};
+  let h = `<div class="status"><span class="badge">${esc(r.language)}</span>`;
+  if (r.state) {
+    const name = STATE_NAME[r.state] || r.state;
+    h += r.state_detected ? `<span class="badge">${esc(name)} + national</span><span>(named in your question · <button type="button" class="linkbtn" data-allindia>search all India</button>)</span>`
+                          : `<span class="badge">${esc(name)} + national</span>`;
+  }
+  if (r.no_match) {
+    // Below the no-match threshold but above the "might help" one: the closest few, clearly labelled as uncertain.
+    let mb = "";
+    if (r.maybe) {
+      // Only the three closest; ones the About-me check rules out stay visible under "Probably not for you".
+      const {shown, nfy} = splitByFit(r.cards.slice(0, 3), p, 3);
+      r.cards = shown;
+      mb = shown.length ? `<h3 class="sec">${t.maybe}</h3>` + shown.map((c, i) => card(c, t, "m" + i)).join("") : "";
+      if (nfy.length)
+        mb += `<details class="nfy"><summary>${t.nfy(nfy.length)}</summary>${nfy.map((c, i) => card(c, t, "mn" + i, {noWhy: true})).join("")}</details>`;
+    }
+    const seen = new Set(r.maybe ? r.cards.map(c => c.id) : []);
+    const fbc = r.fallback_cards.filter(c => !seen.has(c.id));
+    const fb = fbc.length ? fbc.map((c, i) => card(c, t, "f" + i, {noWhy: true})).join("")
+      : (seen.size ? "" : `<div class="actions"><a class="call" href="tel:112">${t.call} 112</a></div>`);
+    h += `</div><div class="nomatch"><h2>${t.none}</h2><p>${r.maybe && mb ? t.maybeSub : t.noneSub}</p></div>` + mb + fb;
+  } else {
+    const {shown, nfy} = splitByFit(r.cards, p, 5);
+    h += `<span>${t.results(shown.length)}</span></div>` + shown.map((c, i) => card(c, t, i)).join("");
+    if (nfy.length)
+      h += `<details class="nfy"><summary>${t.nfy(nfy.length)}</summary>${nfy.map((c, i) => card(c, t, "n" + i, {noWhy: true})).join("")}</details>`;
+    r.cards = shown;
+  }
+  $("#out").innerHTML = h;
+  if ((!r.no_match || r.maybe) && r.cards.length) loadWhy(q, r.cards.filter(c => c.pinned !== "emergency").map(c => c.id), t);
+}
+
+async function loadWhy(q, ids, t) {
+  if (!ids.length) return;
+  try {
+    const res = await fetch("/api/explain?" + new URLSearchParams({q, ids: ids.join(","), lang: t === L.hi ? "hi" : "en"}));
+    if (!res.ok) { console.warn("why-matched unavailable:", res.status); return; }
+    const w = await res.json();
+    if ($("#q").value.trim() !== q) return;
+    for (const [id, x] of Object.entries(w)) {
+      const el = document.querySelector(`[data-why="${CSS.escape(id)}"]`);
+      if (!el || !x.text) continue;
+      const sum = el.parentElement.querySelector(".summary");
+      if (sum && sum.textContent.includes(x.text)) {
+        const s = sum.textContent, at = s.indexOf(x.text);
+        sum.innerHTML = `${esc(s.slice(0, at))}<mark title="${esc(t.why)}">${esc(x.text)}</mark>${esc(s.slice(at + x.text.length))}`;
+      } else { el.innerHTML = `<b>${t.why}:</b> <q>${esc(x.text)}</q>`; el.hidden = false; }
+    }
+  } catch {}
+}
+
+$("#out").addEventListener("click", onCardClick);
+$("#saved").addEventListener("click", onCardClick);
+function onCardClick(e) {
+  const m = e.target.closest(".more");
+  if (m) { const s = document.getElementById(m.dataset.t); const closed = s.classList.toggle("clamp"); m.textContent = closed ? m.dataset.more : m.dataset.less; return; }
+  const pr = e.target.closest("[data-print]");
+  if (pr) {
+    const el = pr.closest(".card"); el.classList.add("printing"); document.body.classList.add("print-one");
+    el.querySelectorAll("details").forEach(d => d.open = true);
+    addEventListener("afterprint", () => { el.classList.remove("printing"); document.body.classList.remove("print-one"); }, {once: true});
+    window.print();
+    return;
+  }
+  const sv = e.target.closest("[data-save]");
+  if (sv) {
+    const id = sv.dataset.save, saved = store.get("saved", {}), t = LAST.t || L.en;
+    if (saved[id]) delete saved[id]; else if (CARDS[id]) { const c = {...CARDS[id]}; delete c.fits; delete c.fails; delete c.score; delete c.pinned; saved[id] = c; }
+    store.set("saved", saved);
+    sv.setAttribute("aria-pressed", !!saved[id]); sv.textContent = saved[id] ? t.saved : t.save;
+    if (!$("#saved-view").hidden) renderSaved();
+    return;
+  }
+  if (e.target.closest("[data-allindia]")) { $("#state").value = "all"; run($("#q").value.trim(), {noDetect: true}); }
+}
+
+function renderSaved() {
+  const saved = Object.values(store.get("saved", {}));
+  LAST = {t: L.en};
+  $("#saved").innerHTML = saved.length ? saved.map((c, i) => card(c, L.en, "v" + i, {noWhy: true})).join("")
+    : `<p class="note">Nothing saved yet. Tap Save on any result to keep its number and link here.</p>`;
+}
+
+async function showEval() {
+  const r = await fetch("/api/eval").then(r => r.json()).catch(() => ({available: false}));
+  if (r.available === false) { $("#eval").innerHTML = `<p class="note">The evaluation has not been run yet.</p>`; return; }
+  const pct = x => `${Math.round(x * 100)}%`;
+  const bar = (x, b) => `<div class="bar"><i${b ? ' class="b"' : ""} style="width:${Math.round(x * 100)}%"></i></div>`;
+  const all = r.by_language.find(x => x.language === "All") || {};
+  const rows = r.by_language.map(x => `<tr${x.language === "All" ? ' style="font-weight:600"' : ""}><td>${esc(x.language)}</td><td class="n">${x.n}</td>
+      <td class="n">${pct(x.recall_at_1)}</td><td>${bar(x.recall_at_1)}</td><td class="n">${pct(x.recall_at_5)}</td><td>${bar(x.recall_at_5)}</td>
+      <td class="n">${pct(x.bm25_recall_at_5)}</td><td>${bar(x.bm25_recall_at_5, true)}</td></tr>`).join("");
+  const lat = r.latency || {};
+  $("#eval").innerHTML = `<p class="note">${esc(r.summary)}</p>
+    <div class="kpis">
+      <div class="kpi"><b>${pct(all.recall_at_1 || 0)}</b>right service first</div>
+      <div class="kpi"><b>${pct(all.recall_at_5 || 0)}</b>right service in the top 5</div>
+      <div class="kpi"><b>${pct(1 - r.no_match.false_answer_rate)}</b>of "nothing fits" questions answered honestly</div>
+      <div class="kpi"><b>${lat.search_p50_ms != null ? Math.round(lat.search_p50_ms) + " ms" : "—"}</b>typical search time${lat.embed_p50_ms != null ? ` (${r.backend === "param2" ? "Param 2" : esc(r.backend)} call ${Math.round(lat.embed_p50_ms)} ms)` : ""}</div>
+    </div>
+    <h3 class="sec">By language</h3>
+    <table><thead><tr><th>Language</th><th>Qs</th><th colspan="2">Right service first</th><th colspan="2">In top 5</th><th colspan="2">Keyword search, top 5</th></tr></thead><tbody>${rows}</tbody></table>
+    ${r.all_india ? `<p class="note">Without choosing a state (all ${r.entries} entries searched at once): right service first ${pct(r.all_india.recall_at_1)}, in the top 5 ${pct(r.all_india.recall_at_5)}.</p>` : ""}
+    ${r.by_set ? `<h3 class="sec">By question group</h3><table><thead><tr><th>Group</th><th>Qs</th><th>Right first</th><th>Top 5</th><th>Said "nothing fits"</th></tr></thead><tbody>${r.by_set.map(x => `<tr><td>${esc(x.set)}</td><td class="n">${x.n}</td><td class="n">${x.recall_at_1 == null ? "—" : pct(x.recall_at_1)}</td><td class="n">${x.recall_at_5 == null ? "—" : pct(x.recall_at_5)}</td><td class="n">${x.honest_no_match == null ? "—" : pct(x.honest_no_match)}</td></tr>`).join("")}</tbody></table>` : ""}
+    ${r.by_kind ? `<h3 class="sec">By type of need</h3><table><thead><tr><th>Type</th><th>Qs</th><th>Right first</th><th>Top 5</th></tr></thead><tbody>${r.by_kind.map(x => `<tr><td>${esc(KIND[x.kind] || x.kind)}</td><td class="n">${x.n}</td><td class="n">${pct(x.recall_at_1)}</td><td class="n">${pct(x.recall_at_5)}</td></tr>`).join("")}</tbody></table>` : ""}
+    ${r.rows ? `<details><summary>Every test question and what came first (${r.rows.length})</summary>
+      <table><thead><tr><th>Question</th><th>First result</th><th></th></tr></thead><tbody>${r.rows.map(x => {
+        const ok = x.no_match ? x.top_score < r.threshold : x.hit1;
+        const first = x.no_match && x.top_score < r.threshold ? "Nothing fits (correct)" : (x.top1_name || "");
+        return `<tr><td><span class="badge">${esc(x.language)}</span> ${esc(x.text)}</td><td>${esc(first)}</td><td>${ok ? "✓" : x.hit5 ? "top 5" : "✗"}</td></tr>`;
+      }).join("")}</tbody></table></details>` : ""}
+    <p class="note">${r.emergency && r.emergency.n ? `Emergencies: 112 was shown first for ${r.emergency.caught} of ${r.emergency.n}. ` : ""}"Keyword search" is a plain word-matching baseline (BM25) over the same entries, used only for this comparison.</p>`;
+}
+
+const VIEWS = ["search", "demo", "saved", "eval"];
+function showView(v) {
+  for (const x of VIEWS) {
+    $(`#${x}-view`).hidden = x !== v;
+    const n = $(`#nav-${x}`); if (x === v) n.setAttribute("aria-current", "page"); else n.removeAttribute("aria-current");
+  }
+  if (v === "eval") showEval();
+  if (v === "saved") renderSaved();
+}
+function renderDemo() {
+  $("#steps").innerHTML = DEMO.map((d, i) => `<div class="step"><h3>${esc(d.title)}</h3><button type="button" class="btn" data-demo="${i}">Run</button>
+    <div class="q">${esc(d.q)}</div><div class="look">${esc(d.look)}</div></div>`).join("");
+}
+$("#steps").addEventListener("click", e => {
+  const b = e.target.closest("[data-demo]"); if (!b) return;
+  const d = DEMO[+b.dataset.demo];
+  $("#state").value = d.state; store.set("state", d.state);
+  if (d.me) { store.set("me", {age: d.me.age ?? "", gender: d.me.gender || "", income: "", groups: []}); renderMe(); }
+  if (d.me) { $("#me").hidden = false; $("#me-toggle").setAttribute("aria-expanded", "true"); }
+  run(d.q);
+  window.scrollTo(0, 0);
+});
+
+$("#f").addEventListener("submit", e => { e.preventDefault(); const q = $("#q").value.trim(); if (q) { $("#q").blur(); run(q); } });
+for (const v of VIEWS) $(`#nav-${v}`).addEventListener("click", e => {
+  e.preventDefault();
+  if (v === "search") { history.replaceState(null, "", "/"); $("#out").innerHTML = ""; $("#home").hidden = false; $("#q").value = ""; }
+  else history.replaceState(null, "", "#" + v);
+  showView(v);
+});
+function renderExamples() {
+  $("#examples").innerHTML = EXAMPLES.map(([l, x]) => `<button type="button" class="ex" data-q="${esc(x)}"><span class="lang">${esc(l)}</span><span class="t">${esc(x)}</span></button>`).join("");
+}
+$("#examples").addEventListener("click", e => { const b = e.target.closest(".ex"); if (b) run(b.dataset.q); });
+$("#groups").insertAdjacentHTML("beforeend", GROUPS.map(([k, l]) => `<button type="button" class="chipbtn" data-group="${k}" aria-pressed="false">${esc(l)}</button>`).join(""));
+$("#me-toggle").addEventListener("click", () => { const m = $("#me"); m.hidden = !m.hidden; $("#me-toggle").setAttribute("aria-expanded", !m.hidden); });
+$("#age").addEventListener("change", e => { const v = e.target.value.trim(); saveMe({age: v === "" ? "" : Math.max(0, Math.min(120, parseInt(v, 10) || 0))}); });
+$("#income").addEventListener("change", e => saveMe({income: e.target.value}));
+$$("[data-gender]").forEach(b => b.addEventListener("click", () => saveMe({gender: profile().gender === b.dataset.gender ? "" : b.dataset.gender})));
+$$("[data-group]").forEach(b => b.addEventListener("click", () => {
+  const g = new Set(profile().groups); g.has(b.dataset.group) ? g.delete(b.dataset.group) : g.add(b.dataset.group); saveMe({groups: [...g]});
+}));
+$("#me-clear").addEventListener("click", () => { store.set("me", {}); renderMe(); });
+$("#state").addEventListener("change", e => store.set("state", e.target.value));
+$("#textsize").addEventListener("click", () => { const on = document.documentElement.classList.toggle("big"); store.set("big", on); $("#textsize").setAttribute("aria-pressed", on); });
+if (store.get("big", false)) { document.documentElement.classList.add("big"); $("#textsize").setAttribute("aria-pressed", "true"); }
+const setOffline = () => { $("#offline").hidden = navigator.onLine; };
+addEventListener("online", setOffline); addEventListener("offline", setOffline); setOffline();
+renderMe();
+const demoReady = fetch("/demo.json").then(r => r.json()).then(d => { EXAMPLES = d.examples; DEMO = d.demo; renderExamples(); renderDemo(); }).catch(() => {});
+
+const infoReady = fetch("/api/info").then(r => r.json()).then(i => {
+  INFO = i;
+  for (const s of i.states) STATE_NAME[s.slug] = s.en;
+  $("#state").insertAdjacentHTML("beforeend", i.states.map(s => `<option value="${esc(s.slug)}">${esc(s.en)} · ${esc(s.hi)}</option>`).join(""));
+  $("#state").value = store.get("state", "all");
+  const k = i.kinds || {};
+  $("#covers").innerHTML = [["scheme", "government schemes"], ["legal_aid", "legal aid offices"], ["helpline", "official helplines"], ["civic_service", "city services"]]
+    .map(([key, label]) => `<div class="cover"><b>${(k[key] || 0).toLocaleString("en-IN")}</b>${label}</div>`).join("");
+  if (i.dev_mode) { const d = $("#dev"); d.hidden = false; d.textContent = "Development mode: results come from a test stand-in, not Param 2."; }
+}).catch(() => {});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
+addEventListener("hashchange", () => { const h = location.hash.slice(1); showView(VIEWS.includes(h) ? h : "search"); });
+const params = new URLSearchParams(location.search);
+Promise.all([infoReady, demoReady]).then(() => {
+  const h = location.hash.slice(1);
+  if (VIEWS.includes(h)) showView(h); else if (params.get("q")) run(params.get("q"));
+});
+</script>
+</body>
+</html>
